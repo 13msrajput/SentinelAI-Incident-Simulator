@@ -1,0 +1,233 @@
+.kb h2 {
+  font-size: 1.15rem;
+}
+.kb-layout {
+  display: grid;
+  grid-template-columns: minmax(210px, 1fr) minmax(0, 2fr);
+  gap: 14px;
+  align-items: start;
+}
+.kb .kb-search {
+  display: flex;
+}
+.kb-search label:first-child {
+  flex: 1;
+}
+.kb-catalog button {
+  display: grid;
+  text-align: left;
+  gap: 4px;
+  width: 100%;
+}
+.kb small,
+.kb dt {
+  color: var(--secondary);
+}
+.kb-catalog button[aria-pressed="true"],
+.kb-source {
+  border-left: 3px solid var(--accent);
+}
+.kb-body p,
+.kb-report li {
+  line-height: 1.55;
+}
+.kb-body h3 {
+  margin-top: 1em;
+}
+.kb-report {
+  display: grid;
+  gap: 16px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+.kb-report section {
+  display: grid;
+  gap: 6px;
+}
+.kb-findings {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.kb-findings li {
+  padding: 6px 0;
+  display: grid;
+  justify-items: start;
+}
+.kb-source {
+  background: var(--surface);
+  padding: 12px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.kb-source pre {
+  max-height: min(40vh, 18rem);
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.kb-source details {
+  margin-block: 0.75rem;
+}
+.kb-source dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 8px;
+}
+.kb-source dl > div {
+  min-width: 0;
+}
+.kb-source dl > div:has(dd[data-long="true"]) {
+  grid-column: 1 / -1;
+}
+.kb-source dd[data-long="true"] {
+  font-family: inherit;
+  line-height: 1.55;
+}
+.kb-report header,
+.kb > header {
+  position: static;
+  height: auto;
+  padding: 0 0 12px;
+  flex-wrap: wrap;
+}
+.kb-report header {
+  display: grid;
+  justify-content: start;
+  gap: 4px;
+}
+.kb-source dd {
+  white-space: pre-wrap;
+  text-align: left;
+  margin: 0;
+}
+.kb-source code {
+  font-size: 0.8rem;
+}
+.kb-report ul {
+  padding-left: 20px;
+}
+.kb-report header small {
+  font-family: monospace;
+}
+@media (max-width: 720px) {
+  .kb-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .kb-source dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .kb-catalog {
+    max-height: 280px;
+    overflow: auto;
+  }
+  .kb input,
+  .kb select {
+    max-width: 100%;
+  }
+}
+.kb .kb-results,
+.kb-catalog {
+  max-height: min(42dvh, 340px);
+  overflow: auto;
+  align-content: start;
+}
+.kb-results article {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+}
+.kb-catalog {
+  max-height: 68dvh;
+}
+.kb-body,
+.kb-results article p {
+  max-width: 80ch;
+  line-height: 1.65;
+}
+.kb-body p {
+  font-size: 15px;
+  margin: 6px 0;
+}
+.kb-body h3 {
+  color: var(--accent);
+  font-weight: 620;
+}
+.kb .kb-search label:first-child {
+  flex: 1 1 235px;
+}
+.monitor .kb-source {
+  background: var(--canvas);
+  border-radius: var(--control);
+}
+.kb-source:focus-visible {
+  outline-offset: -2px;
+}
+.kb-report .highlight {
+  color: var(--info);
+  font-size: 13px;
+}
+.kb-report .kb-findings li {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+  border-bottom: 1px solid var(--border);
+}
+.kb-report section {
+  align-content: start;
+}
+.kb-source dt {
+  text-transform: capitalize;
+}
+.kb-source dd {
+  font-size: 13px;
+}
+.kb-source dl {
+  max-height: 38vh;
+  overflow: auto;
+}
+.kb-source pre {
+  padding: 10px;
+  border: 1px solid var(--border);
+  font: 12px/1.6 var(--mono);
+}
+.kb-report:has(.kb-source) {
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: start;
+}
+.kb-report:has(.kb-source) > :not(.kb-source) {
+  grid-column: 1;
+}
+.kb-report:has(.kb-source) .kb-source {
+  grid-column: 2;
+  grid-row: 1 / span 12;
+  position: sticky;
+  top: 12px;
+  max-height: 90dvh;
+  overflow: auto;
+}
+.kb:has(.kb-source) {
+  overflow: visible;
+}
+@media (max-width: 920px) {
+  .kb-report:has(.kb-source) {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .kb-report:has(.kb-source) .kb-source {
+    position: static;
+    max-height: none;
+  }
+}
+@media (max-width: 720px) {
+  .kb-catalog {
+    max-height: 240px;
+  }
+  .kb-report .kb-findings li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+  .kb.inc-panel {
+    padding: 10px;
+  }
+}

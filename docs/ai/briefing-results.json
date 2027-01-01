@@ -1,0 +1,65 @@
+[
+  {
+    "case": "manual_without_snapshot",
+    "claims": 5,
+    "citation_resolved": 5,
+    "source_support_checks_passed": 5,
+    "sections": [
+      "Executive summary",
+      "Recommended diagnostic steps",
+      "Runbook guidance"
+    ],
+    "gaps": 2
+  },
+  {
+    "case": "database_pool_exhaustion",
+    "claims": 22,
+    "citation_resolved": 22,
+    "source_support_checks_passed": 22,
+    "sections": [
+      "Dependency and potential impact",
+      "Executive summary",
+      "Observed symptoms",
+      "Operator history",
+      "Ranked hypotheses",
+      "Recommended diagnostic steps",
+      "Recovery assessment",
+      "Runbook guidance",
+      "Supporting telemetry"
+    ],
+    "gaps": 5
+  },
+  {
+    "case": "api_timeout",
+    "claims": 11,
+    "citation_resolved": 11,
+    "source_support_checks_passed": 11,
+    "sections": [
+      "Executive summary",
+      "Observed symptoms",
+      "Ranked hypotheses",
+      "Recommended diagnostic steps",
+      "Recovery assessment",
+      "Runbook guidance",
+      "Supporting telemetry"
+    ],
+    "gaps": 2
+  },
+  {
+    "case": "payment_failure",
+    "claims": 20,
+    "citation_resolved": 20,
+    "source_support_checks_passed": 20,
+    "sections": [
+      "Dependency and potential impact",
+      "Executive summary",
+      "Observed symptoms",
+      "Ranked hypotheses",
+      "Recommended diagnostic steps",
+      "Recovery assessment",
+      "Runbook guidance",
+      "Supporting telemetry"
+    ],
+    "gaps": 4
+  }
+]

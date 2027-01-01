@@ -1,0 +1,74 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SentinelAI foundation probes",
+    "version": "0.1.0",
+    "description": "Native wire contract. Probes carry no credentials and expose no internal configuration."
+  },
+  "paths": {
+    "/api/v1/health": {
+      "get": {
+        "operationId": "readHealth",
+        "summary": "Check process liveness",
+        "security": [],
+        "responses": {
+          "200": { "$ref": "#/components/responses/Healthy" }
+        }
+      }
+    },
+    "/api/v1/ready": {
+      "get": {
+        "operationId": "readReadiness",
+        "summary": "Check ability to serve the configured database schema",
+        "security": [],
+        "responses": {
+          "200": { "$ref": "#/components/responses/Healthy" },
+          "503": {
+            "description": "A required dependency is unavailable",
+            "headers": { "X-Request-ID": { "$ref": "#/components/headers/RequestId" } },
+            "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/Problem" } } }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "headers": {
+      "RequestId": {
+        "required": true,
+        "description": "Server-assigned request correlation ID",
+        "schema": { "type": "string", "format": "uuid" }
+      }
+    },
+    "responses": {
+      "Healthy": {
+        "description": "The probe succeeded",
+        "headers": { "X-Request-ID": { "$ref": "#/components/headers/RequestId" } },
+        "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Status" } } }
+      }
+    },
+    "schemas": {
+      "Status": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["status", "request_id"],
+        "properties": {
+          "status": { "const": "ok" },
+          "request_id": { "type": "string", "format": "uuid" }
+        }
+      },
+      "Problem": {
+        "type": "object",
+        "required": ["type", "title", "status", "detail", "instance", "request_id"],
+        "properties": {
+          "type": { "type": "string", "format": "uri-reference" },
+          "title": { "type": "string" },
+          "status": { "const": 503 },
+          "detail": { "type": "string" },
+          "instance": { "type": "string", "format": "uri-reference" },
+          "request_id": { "type": "string", "format": "uuid" }
+        }
+      }
+    }
+  }
+}

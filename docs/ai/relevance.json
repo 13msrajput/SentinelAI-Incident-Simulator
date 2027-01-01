@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "k": 3,
+  "unit": "Each query labels one diagnostic passage per relevant guide, at the heading Diagnostic steps. Partitions group query families by fault. Scores also count any passage from the labeled guide for document-level retrieval.",
+  "development": [
+    [
+      "connection acquisition wait and database pool occupancy",
+      [
+        "database_pool_exhaustion"
+      ]
+    ],
+    [
+      "new checkout release returned errors",
+      [
+        "deployment_regression"
+      ]
+    ],
+    [
+      "session validation problems at auth",
+      [
+        "authentication_failure"
+      ]
+    ],
+    [
+      "requests exceed gateway deadline",
+      [
+        "api_timeout"
+      ]
+    ],
+    [
+      "working set pressure and product service slowdown",
+      [
+        "memory_pressure"
+      ]
+    ]
+  ],
+  "held_out": [
+    [
+      "transactions rolled back and database errors",
+      [
+        "database_deadlocks"
+      ]
+    ],
+    [
+      "slow inventory queries at the database",
+      [
+        "database_query_latency"
+      ]
+    ],
+    [
+      "inventory lookup disappeared during checkout",
+      [
+        "downstream_failure"
+      ]
+    ],
+    [
+      "cache reads take longer on cart",
+      [
+        "cache_degradation"
+      ]
+    ],
+    [
+      "payment processor rejected a purchase",
+      [
+        "payment_failure"
+      ]
+    ],
+    [
+      "gateway arrival volume surges",
+      [
+        "traffic_spike"
+      ]
+    ],
+    [
+      "quota rejection on incoming requests",
+      [
+        "rate_limit_exhaustion"
+      ]
+    ],
+    [
+      "upstream response takes longer on the payment path",
+      [
+        "network_latency"
+      ]
+    ],
+    [
+      "several database callers failed in succession",
+      [
+        "cascading_failure"
+      ]
+    ],
+    [
+      "workers busy and checkout CPU climbs",
+      [
+        "cpu_saturation"
+      ]
+    ],
+    [
+      "checkout is slow during a payment delay",
+      [
+        "network_latency",
+        "cpu_saturation"
+      ]
+    ],
+    [
+      "certificate renewal for mail delivery",
+      []
+    ],
+    [
+      "",
+      []
+    ]
+  ]
+}

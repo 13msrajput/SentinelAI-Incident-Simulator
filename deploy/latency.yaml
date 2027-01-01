@@ -1,0 +1,24 @@
+# Disposable test only. No host port. The relay shares the disposable database namespace.
+services:
+  pg:
+    environment:
+      PGPORT: "5433"
+    command: ["postgres", "-c", "port=5433", "-c", "shared_buffers=32MB", "-c", "max_connections=12", "-c", "log_min_error_statement=panic", "-c", "shared_preload_libraries=pg_stat_statements"]
+  latency:
+    image: sentinel-m12:local
+    network_mode: service:pg
+    entrypoint: ["python", "/fixture.py"]
+    volumes:
+      - ./scripts/pg-latency.py:/fixture.py:ro
+    user: "10001:10001"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; socket.create_connection(('127.0.0.1',5432),1).close()"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    depends_on:
+      pg:
+        condition: service_healthy

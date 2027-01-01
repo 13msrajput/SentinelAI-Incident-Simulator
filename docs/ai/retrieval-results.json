@@ -1,0 +1,1080 @@
+{
+  "development": {
+    "tfidf": {
+      "summary": {
+        "guide": {
+          "precision": 0.3333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "mrr": 0.9,
+          "ndcg": 0.9262
+        },
+        "passage": {
+          "precision": 0.2,
+          "recall": 0.6,
+          "hit": 0.6,
+          "mrr": 0.2333,
+          "ndcg": 0.3262
+        }
+      },
+      "rows": [
+        {
+          "query": "connection acquisition wait and database pool occupancy",
+          "relevant": [
+            "database_pool_exhaustion"
+          ],
+          "retrieved": [
+            "database_pool_exhaustion",
+            "database_pool_exhaustion",
+            "database_pool_exhaustion"
+          ],
+          "citations": [
+            "book/f1f8b3dc-ea54-5ae7-a239-f50a153b992c/1/422-624",
+            "book/f1f8b3dc-ea54-5ae7-a239-f50a153b992c/1/22-133",
+            "book/f1f8b3dc-ea54-5ae7-a239-f50a153b992c/1/153-263"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.5
+          }
+        },
+        {
+          "query": "new checkout release returned errors",
+          "relevant": [
+            "deployment_regression"
+          ],
+          "retrieved": [
+            "deployment_regression",
+            "deployment_regression",
+            "deployment_regression"
+          ],
+          "citations": [
+            "book/627f01d3-a232-50f0-ab61-33814a093d98/1/22-115",
+            "book/627f01d3-a232-50f0-ab61-33814a093d98/1/135-253",
+            "book/627f01d3-a232-50f0-ab61-33814a093d98/1/412-615"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          }
+        },
+        {
+          "query": "session validation problems at auth",
+          "relevant": [
+            "authentication_failure"
+          ],
+          "retrieved": [
+            "authentication_failure",
+            "authentication_failure",
+            "authentication_failure"
+          ],
+          "citations": [
+            "book/6a301e2c-ebc4-5c90-a4b9-226304488fe5/1/22-136",
+            "book/6a301e2c-ebc4-5c90-a4b9-226304488fe5/1/419-615",
+            "book/6a301e2c-ebc4-5c90-a4b9-226304488fe5/1/156-260"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.5
+          }
+        },
+        {
+          "query": "requests exceed gateway deadline",
+          "relevant": [
+            "api_timeout"
+          ],
+          "retrieved": [
+            "rate_limit_exhaustion",
+            "api_timeout",
+            "api_timeout"
+          ],
+          "citations": [
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/139-239",
+            "book/463b99e6-c275-5a3b-bab6-e1174edbfdb8/1/22-116",
+            "book/463b99e6-c275-5a3b-bab6-e1174edbfdb8/1/401-595"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "working set pressure and product service slowdown",
+          "relevant": [
+            "memory_pressure"
+          ],
+          "retrieved": [
+            "memory_pressure",
+            "memory_pressure",
+            "memory_pressure"
+          ],
+          "citations": [
+            "book/1cdb8e35-fc94-5f28-9b66-e1b5c6285732/1/22-125",
+            "book/1cdb8e35-fc94-5f28-9b66-e1b5c6285732/1/406-601",
+            "book/1cdb8e35-fc94-5f28-9b66-e1b5c6285732/1/629-760"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        }
+      ]
+    },
+    "bm25": {
+      "summary": {
+        "guide": {
+          "precision": 0.3333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "mrr": 0.9,
+          "ndcg": 0.9262
+        },
+        "passage": {
+          "precision": 0.2667,
+          "recall": 0.8,
+          "hit": 0.8,
+          "mrr": 0.3,
+          "ndcg": 0.4262
+        }
+      },
+      "rows": [
+        {
+          "query": "connection acquisition wait and database pool occupancy",
+          "relevant": [
+            "database_pool_exhaustion"
+          ],
+          "retrieved": [
+            "database_pool_exhaustion",
+            "database_pool_exhaustion",
+            "database_pool_exhaustion"
+          ],
+          "citations": [
+            "book/f1f8b3dc-ea54-5ae7-a239-f50a153b992c/1/422-624",
+            "book/f1f8b3dc-ea54-5ae7-a239-f50a153b992c/1/22-133",
+            "book/f1f8b3dc-ea54-5ae7-a239-f50a153b992c/1/153-263"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.5
+          }
+        },
+        {
+          "query": "new checkout release returned errors",
+          "relevant": [
+            "deployment_regression"
+          ],
+          "retrieved": [
+            "deployment_regression",
+            "deployment_regression",
+            "deployment_regression"
+          ],
+          "citations": [
+            "book/627f01d3-a232-50f0-ab61-33814a093d98/1/22-115",
+            "book/627f01d3-a232-50f0-ab61-33814a093d98/1/135-253",
+            "book/627f01d3-a232-50f0-ab61-33814a093d98/1/412-615"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          }
+        },
+        {
+          "query": "session validation problems at auth",
+          "relevant": [
+            "authentication_failure"
+          ],
+          "retrieved": [
+            "authentication_failure",
+            "authentication_failure",
+            "authentication_failure"
+          ],
+          "citations": [
+            "book/6a301e2c-ebc4-5c90-a4b9-226304488fe5/1/22-136",
+            "book/6a301e2c-ebc4-5c90-a4b9-226304488fe5/1/419-615",
+            "book/6a301e2c-ebc4-5c90-a4b9-226304488fe5/1/156-260"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.5
+          }
+        },
+        {
+          "query": "requests exceed gateway deadline",
+          "relevant": [
+            "api_timeout"
+          ],
+          "retrieved": [
+            "rate_limit_exhaustion",
+            "api_timeout",
+            "api_timeout"
+          ],
+          "citations": [
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/139-239",
+            "book/463b99e6-c275-5a3b-bab6-e1174edbfdb8/1/22-116",
+            "book/463b99e6-c275-5a3b-bab6-e1174edbfdb8/1/401-595"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "working set pressure and product service slowdown",
+          "relevant": [
+            "memory_pressure"
+          ],
+          "retrieved": [
+            "memory_pressure",
+            "memory_pressure",
+            "memory_pressure"
+          ],
+          "citations": [
+            "book/1cdb8e35-fc94-5f28-9b66-e1b5c6285732/1/22-125",
+            "book/1cdb8e35-fc94-5f28-9b66-e1b5c6285732/1/406-601",
+            "book/1cdb8e35-fc94-5f28-9b66-e1b5c6285732/1/145-247"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.5
+          }
+        }
+      ]
+    }
+  },
+  "held_out": {
+    "tfidf": {
+      "summary": {
+        "guide": {
+          "precision": 0.3333,
+          "recall": 0.9545,
+          "hit": 1.0,
+          "mrr": 0.9091,
+          "ndcg": 0.9107
+        },
+        "passage": {
+          "precision": 0.1818,
+          "recall": 0.5,
+          "hit": 0.5455,
+          "mrr": 0.4091,
+          "ndcg": 0.4226
+        }
+      },
+      "rows": [
+        {
+          "query": "transactions rolled back and database errors",
+          "relevant": [
+            "database_deadlocks"
+          ],
+          "retrieved": [
+            "database_deadlocks",
+            "database_pool_exhaustion",
+            "database_deadlocks"
+          ],
+          "citations": [
+            "book/06c29603-bc8e-52e4-8192-e37c22c95ada/1/22-118",
+            "book/f1f8b3dc-ea54-5ae7-a239-f50a153b992c/1/153-263",
+            "book/06c29603-bc8e-52e4-8192-e37c22c95ada/1/389-585"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "slow inventory queries at the database",
+          "relevant": [
+            "database_query_latency"
+          ],
+          "retrieved": [
+            "downstream_failure",
+            "database_query_latency",
+            "downstream_failure"
+          ],
+          "citations": [
+            "book/0dd16df5-0802-5a39-b293-9fe7656d4e81/1/141-257",
+            "book/72bc59d3-fe3a-50bb-91de-58da0f59c4ce/1/22-113",
+            "book/0dd16df5-0802-5a39-b293-9fe7656d4e81/1/22-121"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "inventory lookup disappeared during checkout",
+          "relevant": [
+            "downstream_failure"
+          ],
+          "retrieved": [
+            "downstream_failure",
+            "downstream_failure",
+            "cpu_saturation"
+          ],
+          "citations": [
+            "book/0dd16df5-0802-5a39-b293-9fe7656d4e81/1/22-121",
+            "book/0dd16df5-0802-5a39-b293-9fe7656d4e81/1/141-257",
+            "book/25ca1f43-1739-5a18-98cb-b2dde9a47708/1/145-259"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          }
+        },
+        {
+          "query": "cache reads take longer on cart",
+          "relevant": [
+            "cache_degradation"
+          ],
+          "retrieved": [
+            "cache_degradation",
+            "cache_degradation",
+            "cache_degradation"
+          ],
+          "citations": [
+            "book/950038d2-806f-5969-90c5-7701a67a6aee/1/138-236",
+            "book/950038d2-806f-5969-90c5-7701a67a6aee/1/22-118",
+            "book/950038d2-806f-5969-90c5-7701a67a6aee/1/395-580"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        },
+        {
+          "query": "payment processor rejected a purchase",
+          "relevant": [
+            "payment_failure"
+          ],
+          "retrieved": [
+            "payment_failure",
+            "payment_failure",
+            "payment_failure"
+          ],
+          "citations": [
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/22-112",
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/132-234",
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/262-368"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          }
+        },
+        {
+          "query": "gateway arrival volume surges",
+          "relevant": [
+            "traffic_spike"
+          ],
+          "retrieved": [
+            "traffic_spike",
+            "traffic_spike",
+            "rate_limit_exhaustion"
+          ],
+          "citations": [
+            "book/3b677e6d-0cc2-5c5e-983d-58ac5d6dfb29/1/22-120",
+            "book/3b677e6d-0cc2-5c5e-983d-58ac5d6dfb29/1/423-621",
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/139-239"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "quota rejection on incoming requests",
+          "relevant": [
+            "rate_limit_exhaustion"
+          ],
+          "retrieved": [
+            "rate_limit_exhaustion",
+            "rate_limit_exhaustion",
+            "rate_limit_exhaustion"
+          ],
+          "citations": [
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/139-239",
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/398-592",
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/22-119"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        },
+        {
+          "query": "upstream response takes longer on the payment path",
+          "relevant": [
+            "network_latency"
+          ],
+          "retrieved": [
+            "network_latency",
+            "payment_failure",
+            "network_latency"
+          ],
+          "citations": [
+            "book/e37d7d90-d6e6-5917-bbd0-e9ff92d5a81c/1/22-124",
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/132-234",
+            "book/e37d7d90-d6e6-5917-bbd0-e9ff92d5a81c/1/274-380"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "several database callers failed in succession",
+          "relevant": [
+            "cascading_failure"
+          ],
+          "retrieved": [
+            "cascading_failure",
+            "database_query_latency",
+            "database_query_latency"
+          ],
+          "citations": [
+            "book/329bc405-2ba3-57f6-b103-9202f3c9a518/1/22-127",
+            "book/72bc59d3-fe3a-50bb-91de-58da0f59c4ce/1/133-244",
+            "book/72bc59d3-fe3a-50bb-91de-58da0f59c4ce/1/403-610"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "workers busy and checkout CPU climbs",
+          "relevant": [
+            "cpu_saturation"
+          ],
+          "retrieved": [
+            "cpu_saturation",
+            "cpu_saturation",
+            "cpu_saturation"
+          ],
+          "citations": [
+            "book/25ca1f43-1739-5a18-98cb-b2dde9a47708/1/145-259",
+            "book/25ca1f43-1739-5a18-98cb-b2dde9a47708/1/22-125",
+            "book/25ca1f43-1739-5a18-98cb-b2dde9a47708/1/418-613"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        },
+        {
+          "query": "checkout is slow during a payment delay",
+          "relevant": [
+            "network_latency",
+            "cpu_saturation"
+          ],
+          "retrieved": [
+            "payment_failure",
+            "network_latency",
+            "network_latency"
+          ],
+          "citations": [
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/132-234",
+            "book/e37d7d90-d6e6-5917-bbd0-e9ff92d5a81c/1/144-246",
+            "book/e37d7d90-d6e6-5917-bbd0-e9ff92d5a81c/1/405-604"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.38685280723454163
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.38685280723454163
+          }
+        },
+        {
+          "query": "certificate renewal for mail delivery",
+          "relevant": [],
+          "retrieved": [],
+          "citations": [],
+          "guide": null,
+          "passage": null
+        },
+        {
+          "query": "",
+          "relevant": [],
+          "retrieved": [],
+          "citations": [],
+          "guide": null,
+          "passage": null
+        }
+      ]
+    },
+    "bm25": {
+      "summary": {
+        "guide": {
+          "precision": 0.3636,
+          "recall": 1.0,
+          "hit": 1.0,
+          "mrr": 0.9545,
+          "ndcg": 0.9721
+        },
+        "passage": {
+          "precision": 0.2424,
+          "recall": 0.6364,
+          "hit": 0.6364,
+          "mrr": 0.4394,
+          "ndcg": 0.4959
+        }
+      },
+      "rows": [
+        {
+          "query": "transactions rolled back and database errors",
+          "relevant": [
+            "database_deadlocks"
+          ],
+          "retrieved": [
+            "database_deadlocks",
+            "database_pool_exhaustion",
+            "database_deadlocks"
+          ],
+          "citations": [
+            "book/06c29603-bc8e-52e4-8192-e37c22c95ada/1/22-118",
+            "book/f1f8b3dc-ea54-5ae7-a239-f50a153b992c/1/153-263",
+            "book/06c29603-bc8e-52e4-8192-e37c22c95ada/1/389-585"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "slow inventory queries at the database",
+          "relevant": [
+            "database_query_latency"
+          ],
+          "retrieved": [
+            "database_query_latency",
+            "downstream_failure",
+            "network_latency"
+          ],
+          "citations": [
+            "book/72bc59d3-fe3a-50bb-91de-58da0f59c4ce/1/22-113",
+            "book/0dd16df5-0802-5a39-b293-9fe7656d4e81/1/141-257",
+            "book/e37d7d90-d6e6-5917-bbd0-e9ff92d5a81c/1/144-246"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "inventory lookup disappeared during checkout",
+          "relevant": [
+            "downstream_failure"
+          ],
+          "retrieved": [
+            "downstream_failure",
+            "downstream_failure",
+            "cpu_saturation"
+          ],
+          "citations": [
+            "book/0dd16df5-0802-5a39-b293-9fe7656d4e81/1/22-121",
+            "book/0dd16df5-0802-5a39-b293-9fe7656d4e81/1/141-257",
+            "book/25ca1f43-1739-5a18-98cb-b2dde9a47708/1/145-259"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          }
+        },
+        {
+          "query": "cache reads take longer on cart",
+          "relevant": [
+            "cache_degradation"
+          ],
+          "retrieved": [
+            "cache_degradation",
+            "cache_degradation",
+            "cache_degradation"
+          ],
+          "citations": [
+            "book/950038d2-806f-5969-90c5-7701a67a6aee/1/138-236",
+            "book/950038d2-806f-5969-90c5-7701a67a6aee/1/22-118",
+            "book/950038d2-806f-5969-90c5-7701a67a6aee/1/395-580"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        },
+        {
+          "query": "payment processor rejected a purchase",
+          "relevant": [
+            "payment_failure"
+          ],
+          "retrieved": [
+            "payment_failure",
+            "payment_failure",
+            "payment_failure"
+          ],
+          "citations": [
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/22-112",
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/132-234",
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/262-368"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575
+          }
+        },
+        {
+          "query": "gateway arrival volume surges",
+          "relevant": [
+            "traffic_spike"
+          ],
+          "retrieved": [
+            "traffic_spike",
+            "rate_limit_exhaustion",
+            "traffic_spike"
+          ],
+          "citations": [
+            "book/3b677e6d-0cc2-5c5e-983d-58ac5d6dfb29/1/22-120",
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/139-239",
+            "book/3b677e6d-0cc2-5c5e-983d-58ac5d6dfb29/1/423-621"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "quota rejection on incoming requests",
+          "relevant": [
+            "rate_limit_exhaustion"
+          ],
+          "retrieved": [
+            "rate_limit_exhaustion",
+            "rate_limit_exhaustion",
+            "rate_limit_exhaustion"
+          ],
+          "citations": [
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/139-239",
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/398-592",
+            "book/a0c74619-3155-5d2f-b302-57757e593af9/1/22-119"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        },
+        {
+          "query": "upstream response takes longer on the payment path",
+          "relevant": [
+            "network_latency"
+          ],
+          "retrieved": [
+            "network_latency",
+            "payment_failure",
+            "network_latency"
+          ],
+          "citations": [
+            "book/e37d7d90-d6e6-5917-bbd0-e9ff92d5a81c/1/22-124",
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/132-234",
+            "book/e37d7d90-d6e6-5917-bbd0-e9ff92d5a81c/1/144-246"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.5
+          }
+        },
+        {
+          "query": "several database callers failed in succession",
+          "relevant": [
+            "cascading_failure"
+          ],
+          "retrieved": [
+            "cascading_failure",
+            "database_query_latency",
+            "database_query_latency"
+          ],
+          "citations": [
+            "book/329bc405-2ba3-57f6-b103-9202f3c9a518/1/22-127",
+            "book/72bc59d3-fe3a-50bb-91de-58da0f59c4ce/1/133-244",
+            "book/72bc59d3-fe3a-50bb-91de-58da0f59c4ce/1/403-610"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit": 0.0,
+            "mrr": 0,
+            "ndcg": 0.0
+          }
+        },
+        {
+          "query": "workers busy and checkout CPU climbs",
+          "relevant": [
+            "cpu_saturation"
+          ],
+          "retrieved": [
+            "cpu_saturation",
+            "cpu_saturation",
+            "cpu_saturation"
+          ],
+          "citations": [
+            "book/25ca1f43-1739-5a18-98cb-b2dde9a47708/1/145-259",
+            "book/25ca1f43-1739-5a18-98cb-b2dde9a47708/1/22-125",
+            "book/25ca1f43-1739-5a18-98cb-b2dde9a47708/1/418-613"
+          ],
+          "guide": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "passage": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        },
+        {
+          "query": "checkout is slow during a payment delay",
+          "relevant": [
+            "network_latency",
+            "cpu_saturation"
+          ],
+          "retrieved": [
+            "payment_failure",
+            "network_latency",
+            "cpu_saturation"
+          ],
+          "citations": [
+            "book/cec3a5d7-8c66-5d62-90c7-9814b02bbede/1/132-234",
+            "book/e37d7d90-d6e6-5917-bbd0-e9ff92d5a81c/1/144-246",
+            "book/25ca1f43-1739-5a18-98cb-b2dde9a47708/1/145-259"
+          ],
+          "guide": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6934264036172708
+          },
+          "passage": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "hit": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6934264036172708
+          }
+        },
+        {
+          "query": "certificate renewal for mail delivery",
+          "relevant": [],
+          "retrieved": [],
+          "citations": [],
+          "guide": null,
+          "passage": null
+        },
+        {
+          "query": "",
+          "relevant": [],
+          "retrieved": [],
+          "citations": [],
+          "guide": null,
+          "passage": null
+        }
+      ]
+    }
+  }
+}

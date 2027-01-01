@@ -1,0 +1,351 @@
+.identity {
+  min-height: 100dvh;
+  background: var(--surface);
+}
+.id-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  border-bottom: 1px solid var(--border);
+  padding: 0 clamp(16px, 4vw, 64px);
+}
+.id-bar .brand {
+  border: 0;
+  padding: 0;
+}
+.id-layout {
+  display: grid;
+  grid-template-columns: minmax(265px, 42%) minmax(0, 1fr);
+  min-height: calc(100dvh - 60px);
+}
+.id-aside {
+  padding: clamp(32px, 5vw, 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  background: var(--canvas);
+  border-right: 1px solid var(--border);
+}
+.id-aside h2 {
+  font-size: 21px;
+  letter-spacing: -0.04em;
+  margin: 24px 0 8px;
+}
+.id-aside p,
+.id-lead,
+.id-demo p,
+.id-field small {
+  color: var(--secondary);
+}
+.id-aside a,
+.id-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  font-weight: 600;
+}
+.id-schematic {
+  color: var(--accent);
+  margin-bottom: 32px;
+  background-image: radial-gradient(var(--border) 1px, transparent 1px);
+  background-size: 16px 16px;
+  padding: 12px 0;
+}
+.id-schematic > svg {
+  display: block;
+  width: 100%;
+}
+.id-main {
+  padding: clamp(32px, 6vw, 88px) clamp(20px, 5vw, 80px);
+  min-width: 0;
+  align-self: center;
+  margin: 0;
+  width: 100%;
+}
+.id-content {
+  max-width: 450px;
+  margin: 0 auto;
+}
+.id-content h1 {
+  font-size: 28px;
+  font-weight: 660;
+  line-height: 1.16;
+  letter-spacing: -0.045em;
+}
+.id-content h1:focus {
+  outline: 0;
+}
+.id-lead {
+  margin: 8px 0 28px;
+}
+.id-content h2 {
+  font-size: 18px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+.id-form {
+  display: grid;
+  gap: 16px;
+}
+.id-field {
+  display: grid;
+  gap: 6px;
+}
+.id-field label,
+.id-form label,
+.identity select {
+  font-weight: 550;
+}
+.id-field small {
+  font-weight: 400;
+}
+.id-input {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.id-input input,
+.identity select {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid var(--outline);
+  border-radius: var(--control);
+  background: var(--surface);
+  color: var(--ink);
+  padding: 9px 12px;
+}
+.id-input:has(button) input {
+  padding-right: 46px;
+}
+.id-input button {
+  position: absolute;
+  right: 2px;
+  width: 38px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+.identity select:focus-visible,
+.identity summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.id-primary {
+  min-height: 42px;
+  border-radius: var(--control);
+  padding: 8px 16px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 650;
+}
+.id-primary:hover:enabled {
+  filter: brightness(0.94);
+}
+.id-primary:disabled {
+  background: var(--raised);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  cursor: default;
+}
+.id-forgot {
+  justify-self: end;
+  margin-top: -8px;
+}
+.id-inline,
+.id-content a {
+  color: var(--accent);
+  font-weight: 600;
+}
+.id-content a:hover,
+.id-aside a:hover,
+.id-inline:hover {
+  text-decoration: underline;
+}
+.id-note,
+.id-alert {
+  background: var(--canvas);
+  border-left: 3px solid var(--outline);
+  padding: 12px 14px;
+  margin: 0 0 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--secondary);
+}
+.id-note svg {
+  margin-top: 2px;
+}
+.id-alert {
+  border-color: var(--critical);
+  color: var(--critical);
+  display: block;
+}
+.id-switch {
+  margin: 18px 0;
+}
+.id-demo,
+.id-section,
+.id-signout {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.id-demo p {
+  margin: 5px 0 14px;
+}
+.id-demo .id-primary,
+.id-signout .id-primary {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--outline);
+}
+.id-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 18px;
+}
+.id-tabs a {
+  min-height: 36px;
+  text-transform: capitalize;
+  padding: 6px 9px;
+}
+.id-tabs a[aria-current="page"] {
+  box-shadow: inset 0 -2px var(--accent);
+}
+.id-facts,
+.id-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  margin: 12px 0;
+}
+.id-facts dd {
+  margin: 0;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+.id-list {
+  list-style: none;
+  padding: 0;
+}
+.id-list li {
+  border-bottom: 1px solid var(--border);
+  padding: 8px 0;
+  overflow-wrap: anywhere;
+}
+.id-list small {
+  color: var(--muted);
+}
+.identity details {
+  padding: 9px 0;
+}
+.identity summary {
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+.identity details .id-form {
+  margin-top: 12px;
+}
+.identity details code {
+  overflow-wrap: anywhere;
+}
+.id-list details {
+  grid-column: 1/-1;
+}
+@media (max-width: 767px) {
+  .id-layout {
+    display: block;
+  }
+  .id-aside {
+    display: none;
+  }
+  .id-main {
+    padding: 32px 20px;
+  }
+  .id-bar {
+    height: 52px;
+  }
+  .id-content h1 {
+    font-size: 28px;
+  }
+  .id-lead {
+    margin-bottom: 22px;
+  }
+  .id-tabs a {
+    padding: 6px;
+  }
+}
+.access-guide,
+.id-aside > a {
+  width: min(100%, 360px);
+}
+.id-aside p {
+  line-height: 1.7;
+}
+.id-content {
+  overflow-wrap: anywhere;
+  animation: none;
+}
+.id-content h2 {
+  font-weight: 620;
+}
+.id-lead {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.id-demo,
+.id-section {
+  margin-top: 20px;
+}
+.id-demo .id-primary {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.id-demo .id-primary:hover {
+  background: var(--selection);
+}
+.id-facts {
+  padding: 14px;
+  background: var(--canvas);
+  border: 1px solid var(--border);
+  border-radius: var(--control);
+  font-size: 13px;
+}
+.role-note {
+  margin-block: 6px;
+  color: var(--secondary);
+}
+.id-form input,
+.id-field,
+.id-list li {
+  min-width: 0;
+}
+.id-main:has(.id-tabs) {
+  align-self: start;
+  padding-block: 40px;
+}
+.id-content:has(.id-tabs) {
+  max-width: 620px;
+}
+.id-tabs a {
+  font-size: 14px;
+}
+@media (max-width: 767px) {
+  .id-primary,
+  .id-tabs a {
+    min-height: 44px;
+  }
+  .id-main {
+    padding: 28px 20px;
+  }
+  .id-content h1 {
+    font-size: 25px;
+  }
+}

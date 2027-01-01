@@ -1,0 +1,66 @@
+# Disposable rehearsal. scripts/rehearse.py supplies fresh, process-only credentials.
+x-api: &api
+  image: sentinel-m12:local
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  pids_limit: 64
+  cpus: ${M12_CPU:-0.1}
+  mem_limit: 488m
+  tmpfs: ["/tmp:size=16m,noexec,nosuid,nodev"]
+  environment: &settings
+    SENTINEL_PROFILE: rehearsal
+    API_HOST: sentinel-rehearsal.onrender.com
+    ALLOWED_ORIGINS: https://sentinel-rehearsal.vercel.app
+    DATABASE_URL: ${M12_API:?use the rehearsal script}
+
+services:
+  pg:
+    image: postgres:17-bookworm@sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8
+    environment:
+      POSTGRES_PASSWORD: ${M12_ADMIN:?use the rehearsal script}
+      POSTGRES_DB: rehearsal
+    command: ["postgres", "-c", "shared_buffers=32MB", "-c", "max_connections=12", "-c", "log_min_error_statement=panic"]
+    networks: [lab]
+    tmpfs: ["/var/lib/postgresql/data:size=320m,noexec,nosuid,nodev"]
+    cpus: 1
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "rehearsal"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+  migrate:
+    <<: *api
+    networks: [lab]
+    cpus: 1
+    profiles: [migration]
+    environment:
+      <<: *settings
+      DATABASE_URL: ${M12_MIGRATE:?use the rehearsal script}
+    command: ["migrate"]
+    healthcheck:
+      disable: true
+  api:
+    <<: *api
+    networks: [lab]
+    depends_on:
+      pg:
+        condition: service_healthy
+    ports: ["127.0.0.1::10000"]
+    stop_grace_period: 25s
+    restart: "on-failure:2"
+  monitor:
+    <<: *api
+    cpus: 1
+    profiles: [monitoring]
+    network_mode: service:api
+    environment: !override
+      SENTINEL_PROFILE: rehearsal
+      API_HOST: sentinel-rehearsal.onrender.com
+    command: ["probe"]
+    healthcheck:
+      disable: true
+
+networks:
+  lab: {}

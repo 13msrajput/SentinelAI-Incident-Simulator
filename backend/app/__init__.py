@@ -1,0 +1,1 @@
+"""SentinelAI native application."""

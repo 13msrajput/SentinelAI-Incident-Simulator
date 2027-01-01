@@ -1,0 +1,614 @@
+{
+  "cases": [
+    {
+      "seed": 9100,
+      "scenario": "database_pool_exhaustion",
+      "control": "restore",
+      "target": "database",
+      "policy": "review",
+      "reason": "Eligible for human review. Execution is blocked until approval.",
+      "before": {
+        "service": "database",
+        "latency_ms": 145.15,
+        "errors_pct": 15.1515,
+        "requests_s": 6.6,
+        "cpu_pct": 25.45,
+        "memory_pct": 49.43,
+        "pool_pct": 94.54,
+        "health": "degraded",
+        "score": 0.6987,
+        "threshold": 0.6514
+      },
+      "effect_ms": 56.04,
+      "observation_wall_ms": 189.249,
+      "result": "verified",
+      "after": [
+        {
+          "service": "database",
+          "latency_ms": 13.82,
+          "errors_pct": 0.0,
+          "requests_s": 9.4,
+          "cpu_pct": 39.83,
+          "memory_pct": 50.79,
+          "pool_pct": 35.76,
+          "health": "healthy",
+          "score": 0.426,
+          "threshold": 0.6514
+        },
+        {
+          "service": "database",
+          "latency_ms": 13.62,
+          "errors_pct": 0.0,
+          "requests_s": 7.4,
+          "cpu_pct": 18.57,
+          "memory_pct": 45.82,
+          "pool_pct": 55.82,
+          "health": "healthy",
+          "score": 0.4411,
+          "threshold": 0.6514
+        },
+        {
+          "service": "database",
+          "latency_ms": 23.35,
+          "errors_pct": 0.0,
+          "requests_s": 6.6,
+          "cpu_pct": 26.1,
+          "memory_pct": 37.17,
+          "pool_pct": 51.26,
+          "health": "healthy",
+          "score": 0.4477,
+          "threshold": 0.6514
+        }
+      ],
+      "failed_services": []
+    },
+    {
+      "seed": 9101,
+      "scenario": "cpu_saturation",
+      "control": "restore",
+      "target": "checkout",
+      "policy": "review",
+      "reason": "Eligible for human review. Execution is blocked until approval.",
+      "before": {
+        "service": "checkout",
+        "latency_ms": 224.23,
+        "errors_pct": 12.5,
+        "requests_s": 6.4,
+        "cpu_pct": 98.4,
+        "memory_pct": 36.13,
+        "pool_pct": null,
+        "health": "degraded",
+        "score": 0.753,
+        "threshold": 0.6514
+      },
+      "effect_ms": 26.71,
+      "observation_wall_ms": 172.813,
+      "result": "verified",
+      "after": [
+        {
+          "service": "checkout",
+          "latency_ms": 20.63,
+          "errors_pct": 0.0,
+          "requests_s": 8.0,
+          "cpu_pct": 39.5,
+          "memory_pct": 30.03,
+          "pool_pct": null,
+          "health": "healthy",
+          "score": 0.4581,
+          "threshold": 0.6514
+        },
+        {
+          "service": "checkout",
+          "latency_ms": 7.4,
+          "errors_pct": 0.0,
+          "requests_s": 7.6,
+          "cpu_pct": 29.07,
+          "memory_pct": 51.5,
+          "pool_pct": null,
+          "health": "healthy",
+          "score": 0.4344,
+          "threshold": 0.6514
+        },
+        {
+          "service": "checkout",
+          "latency_ms": 13.29,
+          "errors_pct": 0.0,
+          "requests_s": 9.2,
+          "cpu_pct": 37.59,
+          "memory_pct": 38.75,
+          "pool_pct": null,
+          "health": "healthy",
+          "score": 0.391,
+          "threshold": 0.6514
+        }
+      ],
+      "failed_services": []
+    },
+    {
+      "seed": 9102,
+      "scenario": "memory_pressure",
+      "control": "restore",
+      "target": "product",
+      "policy": "review",
+      "reason": "Eligible for human review. Execution is blocked until approval.",
+      "before": {
+        "service": "product",
+        "latency_ms": 160.49,
+        "errors_pct": 13.9535,
+        "requests_s": 8.6,
+        "cpu_pct": 26.49,
+        "memory_pct": 96.98,
+        "pool_pct": null,
+        "health": "degraded",
+        "score": 0.7033,
+        "threshold": 0.6514
+      },
+      "effect_ms": 36.57,
+      "observation_wall_ms": 147.972,
+      "result": "verified",
+      "after": [
+        {
+          "service": "product",
+          "latency_ms": 6.99,
+          "errors_pct": 0.0,
+          "requests_s": 6.4,
+          "cpu_pct": 23.41,
+          "memory_pct": 50.34,
+          "pool_pct": null,
+          "health": "healthy",
+          "score": 0.4678,
+          "threshold": 0.6514
+        },
+        {
+          "service": "product",
+          "latency_ms": 17.54,
+          "errors_pct": 0.0,
+          "requests_s": 6.8,
+          "cpu_pct": 43.97,
+          "memory_pct": 48.08,
+          "pool_pct": null,
+          "health": "healthy",
+          "score": 0.4826,
+          "threshold": 0.6514
+        },
+        {
+          "service": "product",
+          "latency_ms": 21.25,
+          "errors_pct": 0.0,
+          "requests_s": 9.8,
+          "cpu_pct": 43.76,
+          "memory_pct": 48.66,
+          "pool_pct": null,
+          "health": "healthy",
+          "score": 0.474,
+          "threshold": 0.6514
+        }
+      ],
+      "failed_services": []
+    },
+    {
+      "seed": 9103,
+      "scenario": "traffic_spike",
+      "control": "restore",
+      "target": "gateway",
+      "policy": "review",
+      "reason": "Eligible for human review. Execution is blocked until approval.",
+      "before": {
+        "service": "gateway",
+        "latency_ms": 195.41,
+        "errors_pct": 20.8696,
+        "requests_s": 23.0,
+        "cpu_pct": 44.69,
+        "memory_pct": 48.61,
+        "pool_pct": null,
+        "health": "degraded",
+        "score": 0.7586,
+        "threshold": 0.6514
+      },
+      "effect_ms": 40.117,
+      "observation_wall_ms": 149.252,
+      "result": "verified",
+      "after": [
+        {
+          "service": "gateway",
+          "latency_ms": 8.9,
+          "errors_pct": 0.0,
+          "requests_s": 9.8,
+          "cpu_pct": 41.81,
+          "memory_pct": 33.39,
+          "pool_pct": null,
+          "health": "healthy",
+          "score": 0.45,
+          "threshold": 0.6514
+        },
+        {
+          "service": "gateway",
+          "latency_ms": 20.95,
+          "errors_pct": 0.0,
+          "requests_s": 7.4,
+          "cpu_pct": 36.81,
+          "memory_pct": 43.42,
+          "pool_pct": null,
+          "health": "healthy",
+          "score": 0.4412,
+          "threshold": 0.6514
+        },
+        {
+          "service": "gateway",
+          "latency_ms": 10.8,
+          "errors_pct": 0.0,
+          "requests_s": 9.4,
+          "cpu_pct": 33.08,
+          "memory_pct": 37.77,
+          "pool_pct": null,
+          "health": "healthy",
+          "score": 0.4108,
+          "threshold": 0.6514
+        }
+      ],
+      "failed_services": []
+    },
+    {
+      "seed": 9104,
+      "scenario": "database_query_latency",
+      "control": "ambiguous",
+      "target": null,
+      "policy": "deny",
+      "reason": "No unique supported pressure signature. Review the measurements manually."
+    },
+    {
+      "seed": 9105,
+      "scenario": "payment_failure",
+      "control": "unsupported",
+      "target": null,
+      "policy": "deny",
+      "reason": "No unique supported pressure signature. Review the measurements manually."
+    },
+    {
+      "seed": 9106,
+      "scenario": "database_pool_exhaustion",
+      "control": "reject",
+      "target": "database",
+      "policy": "review",
+      "reason": "Eligible for human review. Execution is blocked until approval.",
+      "before": {
+        "service": "database",
+        "latency_ms": 183.26,
+        "errors_pct": 23.3333,
+        "requests_s": 6.0,
+        "cpu_pct": 17.49,
+        "memory_pct": 53.36,
+        "pool_pct": 97.3,
+        "health": "degraded",
+        "score": 0.7174,
+        "threshold": 0.6514
+      },
+      "result": "rejected"
+    },
+    {
+      "seed": 9107,
+      "scenario": "database_pool_exhaustion",
+      "control": "expired",
+      "target": "database",
+      "policy": "review",
+      "reason": "Eligible for human review. Execution is blocked until approval.",
+      "before": {
+        "service": "database",
+        "latency_ms": 154.13,
+        "errors_pct": 15.6863,
+        "requests_s": 10.2,
+        "cpu_pct": 22.24,
+        "memory_pct": 50.9,
+        "pool_pct": 95.48,
+        "health": "degraded",
+        "score": 0.7198,
+        "threshold": 0.6514
+      },
+      "result": "expired"
+    },
+    {
+      "seed": 9108,
+      "scenario": "database_pool_exhaustion",
+      "control": "paused",
+      "target": "database",
+      "policy": "review",
+      "reason": "Eligible for human review. Execution is blocked until approval.",
+      "before": {
+        "service": "database",
+        "latency_ms": 143.73,
+        "errors_pct": 22.2222,
+        "requests_s": 7.2,
+        "cpu_pct": 15.9,
+        "memory_pct": 37.07,
+        "pool_pct": 95.78,
+        "health": "degraded",
+        "score": 0.7438,
+        "threshold": 0.6514
+      },
+      "result": "denied"
+    },
+    {
+      "seed": 9109,
+      "scenario": "database_pool_exhaustion",
+      "control": "missing",
+      "target": null,
+      "policy": "deny",
+      "reason": "Incomplete telemetry or missing detector results for this interval."
+    },
+    {
+      "seed": 9110,
+      "scenario": "database_pool_exhaustion",
+      "control": "partial",
+      "target": "database",
+      "policy": "review",
+      "reason": "Eligible for human review. Execution is blocked until approval.",
+      "before": {
+        "service": "database",
+        "latency_ms": 144.96,
+        "errors_pct": 15.0,
+        "requests_s": 8.0,
+        "cpu_pct": 42.38,
+        "memory_pct": 46.54,
+        "pool_pct": 98.32,
+        "health": "degraded",
+        "score": 0.7051,
+        "threshold": 0.6514
+      },
+      "effect_ms": 57.496,
+      "observation_wall_ms": 244.42,
+      "result": "partial",
+      "after": [
+        {
+          "service": "database",
+          "latency_ms": 6.94,
+          "errors_pct": 0.0,
+          "requests_s": 8.0,
+          "cpu_pct": 38.43,
+          "memory_pct": 54.87,
+          "pool_pct": 41.87,
+          "health": "healthy",
+          "score": 0.4834,
+          "threshold": 0.6514
+        },
+        {
+          "service": "database",
+          "latency_ms": 20.38,
+          "errors_pct": 0.0,
+          "requests_s": 6.4,
+          "cpu_pct": 35.41,
+          "memory_pct": 33.33,
+          "pool_pct": 42.26,
+          "health": "healthy",
+          "score": 0.429,
+          "threshold": 0.6514
+        },
+        {
+          "service": "database",
+          "latency_ms": 7.79,
+          "errors_pct": 0.0,
+          "requests_s": 7.6,
+          "cpu_pct": 45.16,
+          "memory_pct": 36.48,
+          "pool_pct": 47.74,
+          "health": "healthy",
+          "score": 0.4677,
+          "threshold": 0.6514
+        }
+      ],
+      "failed_services": [
+        "gateway"
+      ]
+    },
+    {
+      "seed": 9111,
+      "scenario": "database_pool_exhaustion",
+      "control": "failed",
+      "target": "database",
+      "policy": "review",
+      "reason": "Eligible for human review. Execution is blocked until approval.",
+      "before": {
+        "service": "database",
+        "latency_ms": 195.57,
+        "errors_pct": 15.0,
+        "requests_s": 8.0,
+        "cpu_pct": 36.64,
+        "memory_pct": 51.7,
+        "pool_pct": 96.36,
+        "health": "degraded",
+        "score": 0.6968,
+        "threshold": 0.6514
+      },
+      "effect_ms": 90.716,
+      "observation_wall_ms": 239.695,
+      "result": "not_verified",
+      "after": [
+        {
+          "service": "database",
+          "latency_ms": 20.51,
+          "errors_pct": 0.0,
+          "requests_s": 10.0,
+          "cpu_pct": 27.63,
+          "memory_pct": 45.03,
+          "pool_pct": 47.03,
+          "health": "degraded",
+          "score": 0.4486,
+          "threshold": 0.6514
+        },
+        {
+          "service": "database",
+          "latency_ms": 22.46,
+          "errors_pct": 0.0,
+          "requests_s": 9.8,
+          "cpu_pct": 47.03,
+          "memory_pct": 46.79,
+          "pool_pct": 51.4,
+          "health": "degraded",
+          "score": 0.5126,
+          "threshold": 0.6514
+        },
+        {
+          "service": "database",
+          "latency_ms": 18.32,
+          "errors_pct": 0.0,
+          "requests_s": 6.0,
+          "cpu_pct": 36.81,
+          "memory_pct": 39.09,
+          "pool_pct": 40.76,
+          "health": "degraded",
+          "score": 0.428,
+          "threshold": 0.6514
+        }
+      ],
+      "failed_services": [
+        "auth",
+        "checkout",
+        "database",
+        "gateway",
+        "inventory",
+        "payment",
+        "product",
+        "user"
+      ]
+    }
+  ],
+  "workers": [
+    {
+      "startup_s": 3.544,
+      "db_growth_bytes": 3883008,
+      "peak_mib": 101.16
+    },
+    {
+      "startup_s": 6.408,
+      "db_growth_bytes": 3043328,
+      "peak_mib": 93.7
+    }
+  ],
+  "latency": {
+    "workspace": {
+      "n": 12,
+      "median_ms": 24.64,
+      "p95_ms": 38.47,
+      "max_ms": 38.47
+    },
+    "all_http": {
+      "n": 130,
+      "median_ms": 41.02,
+      "p95_ms": 117.32,
+      "max_ms": 204.45
+    },
+    "start": {
+      "n": 12,
+      "median_ms": 73.23,
+      "p95_ms": 204.45,
+      "max_ms": 204.45
+    },
+    "inject": {
+      "n": 12,
+      "median_ms": 77.04,
+      "p95_ms": 115.57,
+      "max_ms": 115.57
+    },
+    "incidents": {
+      "n": 12,
+      "median_ms": 12.68,
+      "p95_ms": 114.96,
+      "max_ms": 114.96
+    },
+    "dry_run": {
+      "n": 12,
+      "median_ms": 35.33,
+      "p95_ms": 102.47,
+      "max_ms": 102.47
+    },
+    "policy_with_evidence": {
+      "n": 12,
+      "median_ms": 21.32,
+      "p95_ms": 60.46,
+      "max_ms": 60.46
+    },
+    "receipt_and_commit": {
+      "n": 12,
+      "median_ms": 4.98,
+      "p95_ms": 15.51,
+      "max_ms": 15.51
+    },
+    "propose": {
+      "n": 9,
+      "median_ms": 47.85,
+      "p95_ms": 74.28,
+      "max_ms": 74.28
+    },
+    "unauthorized": {
+      "n": 9,
+      "median_ms": 12.95,
+      "p95_ms": 70.25,
+      "max_ms": 70.25
+    },
+    "premature": {
+      "n": 9,
+      "median_ms": 33.38,
+      "p95_ms": 111.87,
+      "max_ms": 111.87
+    },
+    "approve": {
+      "n": 8,
+      "median_ms": 41.35,
+      "p95_ms": 98.17,
+      "max_ms": 98.17
+    },
+    "release": {
+      "n": 6,
+      "median_ms": 113.9,
+      "p95_ms": 168.31,
+      "max_ms": 168.31
+    },
+    "replay": {
+      "n": 6,
+      "median_ms": 14.97,
+      "p95_ms": 25.93,
+      "max_ms": 25.93
+    },
+    "tick": {
+      "n": 12,
+      "median_ms": 53.37,
+      "p95_ms": 111.36,
+      "max_ms": 111.36
+    },
+    "verify": {
+      "n": 6,
+      "median_ms": 35.61,
+      "p95_ms": 64.54,
+      "max_ms": 64.54
+    },
+    "reject": {
+      "n": 1,
+      "median_ms": 140.99,
+      "p95_ms": 140.99,
+      "max_ms": 140.99
+    },
+    "after_rejection": {
+      "n": 1,
+      "median_ms": 44.06,
+      "p95_ms": 44.06,
+      "max_ms": 44.06
+    },
+    "expired": {
+      "n": 1,
+      "median_ms": 129.83,
+      "p95_ms": 129.83,
+      "max_ms": 129.83
+    },
+    "pause": {
+      "n": 1,
+      "median_ms": 21.16,
+      "p95_ms": 21.16,
+      "max_ms": 21.16
+    },
+    "after_pause": {
+      "n": 1,
+      "median_ms": 25.62,
+      "p95_ms": 25.62,
+      "max_ms": 25.62
+    }
+  }
+}

@@ -1,0 +1,82 @@
+name: SentinelAI release checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: foundation-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12.4'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24.16.0'
+      - name: Check source distribution and scan history
+        run: |
+          python scripts/check_public.py
+          python scripts/check-release.py
+          curl -fsSL https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o "$RUNNER_TEMP/gitleaks.tgz"
+          cd "$RUNNER_TEMP"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  gitleaks.tgz" | sha256sum -c -
+          tar -xzf gitleaks.tgz gitleaks
+          ./gitleaks git --redact "$GITHUB_WORKSPACE"
+      - name: Install and test backend
+        run: |
+          python -m venv .venv
+          source .venv/bin/activate
+          python -m pip install --require-hashes --only-binary=:all: -r backend/requirements/dev-linux-py312.txt
+          python -m pip install --require-hashes --only-binary=:all: -r backend/requirements/training-linux-py312.txt
+          python scripts/verify-serving.py
+          python -m pip check
+          ruff check backend
+          ruff format --check backend
+          mypy --config-file backend/pyproject.toml backend/app
+          pytest -q backend/tests
+          pip-audit --local
+      - name: Install and test frontend
+        working-directory: frontend
+        run: |
+          npm install --global npm@12.0.2
+          npm ci --ignore-scripts
+          npm audit
+          npm run lint
+          npm run format:check
+          npm run typecheck
+          npm run test:ci
+          npm run build
+          npm run build:portfolio
+          python ../scripts/export-replay.py
+          python ../scripts/test-replay.py
+          VITE_API_BASE=https://sentinel-rehearsal.onrender.com/api/v1 AUTH_ISSUER=https://abcdefghijklmnopqrst.supabase.co/auth/v1 python ../scripts/package-web.py
+          npx --no-install playwright install --with-deps chromium
+          npm run test:e2e
+      - name: Build production image and exercise disposable PostgreSQL
+        run: |
+          docker build -t sentinel-m12:local .
+          docker save -o "$RUNNER_TEMP/api.tar" sentinel-m12:local
+          python scripts/check-release.py "$RUNNER_TEMP/api.tar"
+          docker pull postgres:17-bookworm@sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8
+          .venv/bin/python scripts/rehearse.py
+          .venv/bin/python scripts/rehearse.py --mode browser --web .local/static-*
+      - name: Generate local SBOM and block vulnerable images
+        run: |
+          docker run --rm -v "$RUNNER_TEMP/api.tar:/input.tar:ro" \
+            aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 \
+            image --input /input.tar --format cyclonedx > "$RUNNER_TEMP/sbom.cdx.json"
+          jq -e '.bomFormat == "CycloneDX" and (.components | length > 0)' "$RUNNER_TEMP/sbom.cdx.json"
+          docker run --rm -v "$RUNNER_TEMP/api.tar:/input.tar:ro" \
+            aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 \
+            image --input /input.tar --scanners vuln --severity HIGH,CRITICAL --exit-code 1

@@ -1,0 +1,402 @@
+.investigation {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.investigation-heading,
+.inv-tools,
+.graph-key,
+.axis {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.investigation-heading,
+.axis {
+  justify-content: space-between;
+}
+.investigation-heading h1 {
+  font-size: 1.45rem;
+  margin: 0.4rem 0;
+}
+.investigation-heading p,
+.graph-key,
+.investigation small,
+.investigation-heading p {
+  color: var(--muted);
+}
+.investigation-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.3fr) minmax(290px, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.investigation .panel {
+  min-width: 0;
+}
+.investigation .panel-title,
+.investigation .panel > p,
+.investigation .panel > details,
+.inv-tools,
+.graph-key,
+.inv-inspector > h3,
+.inv-inspector > label,
+.hypothesis,
+.span-detail,
+.waterfall > code,
+.evidence-detail > code {
+  padding: 10px 16px;
+}
+.investigation .panel p {
+  margin: 0.3rem 0;
+}
+.investigation h3 {
+  font-size: 1rem;
+  margin: 8px 0 0;
+}
+.inv-tools label,
+.inv-inspector label {
+  display: grid;
+  gap: 4px;
+  font-size: 0.8rem;
+}
+.investigation select,
+.investigation input {
+  min-width: 0;
+  max-width: 100%;
+}
+.investigation .panel-title small {
+  margin-left: auto;
+}
+.graph-scroll,
+.inv-table {
+  overflow: auto;
+  max-width: 100%;
+  overscroll-behavior: contain;
+}
+.graph-scroll {
+  width: 100%;
+  aspect-ratio: 865 / 520;
+  max-height: min(60vh, 620px);
+  container-type: size;
+  background: radial-gradient(var(--border) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+.graph-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 16px;
+  border-top: 1px solid var(--border);
+}
+.graph-navigation div {
+  display: flex;
+  gap: 4px;
+}
+.graph-scroll > svg {
+  display: block;
+  margin-inline: auto;
+  height: auto;
+}
+.dep-edge {
+  stroke: var(--muted);
+  stroke-width: 1.7;
+}
+.dep-edge.impact {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.dep-node {
+  cursor: pointer;
+  color: var(--ink);
+}
+.dep-node rect {
+  fill: var(--surface);
+  stroke: var(--border);
+  stroke-width: 2;
+}
+.dep-node.selected rect,
+.dep-node:focus rect {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.dep-node text {
+  fill: currentColor;
+  font:
+    600 14px "Inter Variable",
+    sans-serif;
+}
+.dep-node .node-state {
+  fill: var(--muted);
+  font:
+    12px "Inter Variable",
+    sans-serif;
+}
+.dep-node .degraded,
+.dep-node .critical {
+  fill: var(--warning);
+}
+.graph-key {
+  font-size: 0.8rem;
+}
+.rank-list {
+  list-style: decimal;
+  padding-left: 42px;
+  padding-right: 16px;
+}
+.rank-list button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 4px 8px;
+}
+.investigation button[aria-pressed="true"],
+.selected-row {
+  background: var(--raised);
+  color: var(--accent);
+}
+.investigation dl {
+  display: grid;
+  grid-template-columns: minmax(100px, 0.9fr) minmax(0, 1.2fr);
+  gap: 6px 12px;
+  font-size: 0.85rem;
+}
+.investigation dt {
+  color: var(--muted);
+}
+.investigation dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.blast-panel {
+  grid-column: 1;
+  grid-row: 2;
+}
+.inv-inspector {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+.investigation table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+.investigation th,
+.investigation td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+}
+.investigation th {
+  font-size: 0.8rem;
+}
+.waterfall .axis {
+  display: flex;
+  min-width: 220px;
+}
+.waterfall td:nth-child(2) {
+  width: 48%;
+}
+.span-track {
+  position: relative;
+  height: 15px;
+  border-left: 1px solid var(--border);
+  background: var(--raised);
+}
+.span-track span {
+  position: absolute;
+  min-width: 1px;
+  height: 11px;
+  top: 2px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+.span-track .error {
+  background: var(--critical);
+}
+.span-track .critical {
+  border-bottom: 3px solid var(--ink);
+}
+.waterfall code,
+.evidence-detail code {
+  overflow-wrap: anywhere;
+}
+.investigation details > summary {
+  cursor: pointer;
+}
+.investigation button {
+  overflow-wrap: anywhere;
+}
+.investigation input[type="number"] {
+  width: 9rem;
+}
+@media (max-width: 950px) {
+  .investigation-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .inv-inspector,
+  .blast-panel {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+@media (max-width: 600px) {
+  .waterfall table,
+  .waterfall thead,
+  .waterfall tbody {
+    display: block;
+  }
+  .waterfall tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .waterfall tr > :nth-child(2) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    border: 0;
+  }
+  .waterfall tr > :first-child,
+  .waterfall tr > :last-child {
+    border: 0;
+    font-size: 0.78rem;
+    padding: 5px 7px;
+  }
+  .waterfall td:first-child {
+    display: flex;
+    align-items: center;
+  }
+  .waterfall td:first-child button {
+    padding: 5px 3px;
+  }
+  .waterfall td:last-child {
+    max-width: 80px;
+  }
+  .investigation .panel-title,
+  .inv-tools {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .investigation .panel-title small {
+    margin-left: 0;
+  }
+  .investigation-grid {
+    gap: 10px;
+  }
+}
+.investigation .node-picker {
+  padding: 0 16px 10px;
+}
+.node-picker label {
+  max-width: 360px;
+}
+.dep-node rect,
+.dep-edge,
+.span-track span {
+  transition:
+    stroke var(--fast),
+    fill var(--fast),
+    opacity var(--fast);
+}
+.dep-node .healthy {
+  fill: var(--healthy);
+}
+.dep-node.candidate rect {
+  stroke: var(--warning);
+  stroke-width: 2.5;
+}
+.dep-node.selected rect {
+  fill: var(--selection);
+  stroke-width: 3.5;
+}
+.dep-node:focus-visible rect {
+  stroke: var(--ink);
+  stroke-dasharray: 4 2;
+}
+.graph-panel .inv-tools {
+  align-items: end;
+  gap: 8px;
+}
+.graph-panel output {
+  align-self: center;
+  font-family: var(--mono);
+  color: var(--secondary);
+}
+.inv-inspector .rank-list {
+  padding-block: 8px;
+}
+.monitor .rank-list button {
+  margin-block: 2px;
+}
+.waterfall .inv-table {
+  max-height: 60vh;
+}
+.waterfall .inv-table thead {
+  position: sticky;
+  top: 0;
+  background: var(--raised);
+  z-index: 1;
+}
+.waterfall .axis {
+  flex-wrap: nowrap;
+}
+.waterfall .span-track {
+  background:
+    linear-gradient(
+      to right,
+      transparent 49.8%,
+      var(--border) 50%,
+      transparent 50.2%
+    ),
+    var(--canvas);
+}
+.waterfall tr[data-contributes="false"] .span-track span {
+  opacity: 0.38;
+}
+.waterfall tr[data-contributes="true"] td:first-child {
+  box-shadow: inset 3px 0 var(--info);
+}
+.waterfall .selected-row td {
+  background: var(--selection);
+}
+.monitor .waterfall td button {
+  border: none;
+  padding: 4px 6px;
+  font-size: 13px;
+}
+.waterfall .span-detail {
+  border-top: 1px solid var(--border);
+  background: var(--canvas);
+}
+.waterfall td:last-child,
+.waterfall th:last-child {
+  text-align: right;
+}
+@media (min-width: 951px) {
+  .inv-inspector {
+    position: sticky;
+    top: 10px;
+    max-height: calc(100dvh - 20px);
+    overflow: auto;
+  }
+}
+@media (max-width: 600px) {
+  .graph-navigation {
+    padding-inline: 6px;
+    flex-wrap: wrap;
+  }
+  .graph-navigation svg {
+    max-width: 72px;
+  }
+  .monitor .waterfall td button {
+    padding: 4px;
+    font-size: 12px;
+    min-height: 32px;
+  }
+  .waterfall .axis {
+    min-width: 0;
+  }
+}

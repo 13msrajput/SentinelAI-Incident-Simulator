@@ -1,0 +1,2733 @@
+{
+  "dataset": "commerce-outlook-v2",
+  "dataset_sha256": "6dc644330fb28ecff3bc2df4f278ecea974f011165507bd90beabca992f80f13",
+  "trained": "2026-12-18T14:05:52.752685+00:00",
+  "selection_sha256": "c17da10f5db5e849486d9775c0ec3cdd90be66dbf127cf41e92ffb8db6c62091",
+  "config": {
+    "tree": {
+      "max_depth": 5,
+      "min_samples_leaf": 80,
+      "random_state": 511
+    },
+    "logistic": {
+      "C": 0.1,
+      "max_iter": 300,
+      "solver": "lbfgs"
+    },
+    "prevalence": "per service"
+  },
+  "validation": {
+    "forecasts": {
+      "5": {
+        "latency_ms": {
+          "persistence": {
+            "n": 7216,
+            "mae": 9.361205654101994,
+            "rmse": 23.345847074746985
+          },
+          "average": {
+            "n": 7216,
+            "mae": 12.796880312269032,
+            "rmse": 32.19791022121954
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 17.95794068736142,
+            "rmse": 46.5687906816226
+          }
+        },
+        "error_pct": {
+          "persistence": {
+            "n": 7216,
+            "mae": 0.6373780202499296,
+            "rmse": 2.5983609799774414
+          },
+          "average": {
+            "n": 7216,
+            "mae": 1.1290078785328113,
+            "rmse": 3.5357949932422623
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 1.549680482645421,
+            "rmse": 5.093453118996264
+          }
+        },
+        "requests_per_second": {
+          "persistence": {
+            "n": 7216,
+            "mae": 2.528852549889135,
+            "rmse": 3.8042316559641143
+          },
+          "average": {
+            "n": 7216,
+            "mae": 2.3759885439763484,
+            "rmse": 3.244087093727993
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 2.3642461197339246,
+            "rmse": 3.301445964201967
+          }
+        },
+        "cpu_pct": {
+          "persistence": {
+            "n": 7216,
+            "mae": 11.155727549889138,
+            "rmse": 13.661669889964863
+          },
+          "average": {
+            "n": 7216,
+            "mae": 8.8369463691796,
+            "rmse": 10.49179616006144
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 11.100382483370288,
+            "rmse": 13.65691599179235
+          }
+        },
+        "memory_pct": {
+          "persistence": {
+            "n": 7216,
+            "mae": 9.055576496674059,
+            "rmse": 11.12692292855905
+          },
+          "average": {
+            "n": 7216,
+            "mae": 7.221411908721359,
+            "rmse": 8.573182354289068
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 9.045989467849225,
+            "rmse": 11.225931742474485
+          }
+        },
+        "pool_pct": {
+          "persistence": {
+            "n": 656,
+            "mae": 7.399710365853657,
+            "rmse": 9.289355245879358
+          },
+          "average": {
+            "n": 656,
+            "mae": 6.237553353658536,
+            "rmse": 7.965088505741928
+          },
+          "seasonal": {
+            "n": 656,
+            "mae": 7.8847408536585375,
+            "rmse": 10.570859961959853
+          }
+        }
+      },
+      "10": {
+        "latency_ms": {
+          "persistence": {
+            "n": 7216,
+            "mae": 11.763411862527716,
+            "rmse": 31.73930437024217
+          },
+          "average": {
+            "n": 7216,
+            "mae": 14.39395717849224,
+            "rmse": 36.31319556290934
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 17.945102549889135,
+            "rmse": 46.56749748698834
+          }
+        },
+        "error_pct": {
+          "persistence": {
+            "n": 7216,
+            "mae": 0.9040845284573943,
+            "rmse": 3.5023937170032995
+          },
+          "average": {
+            "n": 7216,
+            "mae": 1.3037922053276083,
+            "rmse": 3.981169243101016
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 1.551461670726846,
+            "rmse": 5.094291554691038
+          }
+        },
+        "requests_per_second": {
+          "persistence": {
+            "n": 7216,
+            "mae": 3.154018847006652,
+            "rmse": 4.695068059125727
+          },
+          "average": {
+            "n": 7216,
+            "mae": 2.4518015521064305,
+            "rmse": 3.3209770521536672
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 2.341879157427938,
+            "rmse": 3.2771474061981434
+          }
+        },
+        "cpu_pct": {
+          "persistence": {
+            "n": 7216,
+            "mae": 11.074878048780487,
+            "rmse": 13.657597467986855
+          },
+          "average": {
+            "n": 7216,
+            "mae": 8.80386109571323,
+            "rmse": 10.48387581313518
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 11.112896341463415,
+            "rmse": 13.66528988815359
+          }
+        },
+        "memory_pct": {
+          "persistence": {
+            "n": 7216,
+            "mae": 9.115303492239468,
+            "rmse": 11.165883291583512
+          },
+          "average": {
+            "n": 7216,
+            "mae": 7.218517876940132,
+            "rmse": 8.59633147113138
+          },
+          "seasonal": {
+            "n": 7216,
+            "mae": 9.052430709534368,
+            "rmse": 11.232383287292087
+          }
+        },
+        "pool_pct": {
+          "persistence": {
+            "n": 656,
+            "mae": 7.560807926829269,
+            "rmse": 9.887766639431458
+          },
+          "average": {
+            "n": 656,
+            "mae": 6.309641768292683,
+            "rmse": 8.190751191256293
+          },
+          "seasonal": {
+            "n": 656,
+            "mae": 7.838079268292683,
+            "rmse": 10.520662465810421
+          }
+        }
+      }
+    },
+    "risks": {
+      "degradation": {
+        "prevalence": {
+          "algorithm": "prevalence",
+          "threshold": 1.01,
+          "eligible": 6930,
+          "excluded_active": 286,
+          "matrix": [
+            [
+              6814,
+              0
+            ],
+            [
+              116,
+              0
+            ]
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "average_precision": 0.03606553471689816,
+          "roc_auc": 0.7185852150238354,
+          "brier": 0.016270133763708845,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 6930,
+              "predicted": 0.01706850535761981,
+              "observed": 0.01673881673881674
+            }
+          ],
+          "ece": 0.0003296886188030694,
+          "leads": {
+            "0": 58
+          },
+          "by_run_category": {
+            "cpu_saturation": {
+              "missed": 2
+            },
+            "memory_pressure": {
+              "missed": 2
+            },
+            "database_pool_exhaustion": {
+              "missed": 8
+            },
+            "database_query_latency": {
+              "missed": 8
+            },
+            "database_deadlocks": {
+              "missed": 8
+            },
+            "api_timeout": {
+              "missed": 1
+            },
+            "downstream_failure": {
+              "missed": 4
+            },
+            "authentication_failure": {
+              "missed": 2
+            },
+            "cache_degradation": {
+              "missed": 5
+            },
+            "payment_failure": {
+              "missed": 3
+            },
+            "traffic_spike": {
+              "missed": 1
+            },
+            "rate_limit_exhaustion": {
+              "missed": 1
+            },
+            "deployment_regression": {
+              "missed": 2
+            },
+            "network_latency": {
+              "missed": 3
+            },
+            "cascading_failure": {
+              "missed": 8
+            }
+          },
+          "false_alerts": 0,
+          "false_alerts_per_service_hour": 0.0
+        },
+        "logistic": {
+          "algorithm": "logistic",
+          "threshold": 1.01,
+          "eligible": 6930,
+          "excluded_active": 286,
+          "matrix": [
+            [
+              6814,
+              0
+            ],
+            [
+              116,
+              0
+            ]
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "average_precision": 0.020814828383243215,
+          "roc_auc": 0.5754557047862919,
+          "brier": 0.016452771574404265,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 6930,
+              "predicted": 0.017226866597931195,
+              "observed": 0.01673881673881674
+            }
+          ],
+          "ece": 0.000488049859114454,
+          "leads": {
+            "0": 58
+          },
+          "by_run_category": {
+            "cpu_saturation": {
+              "missed": 2
+            },
+            "memory_pressure": {
+              "missed": 2
+            },
+            "database_pool_exhaustion": {
+              "missed": 8
+            },
+            "database_query_latency": {
+              "missed": 8
+            },
+            "database_deadlocks": {
+              "missed": 8
+            },
+            "api_timeout": {
+              "missed": 1
+            },
+            "downstream_failure": {
+              "missed": 4
+            },
+            "authentication_failure": {
+              "missed": 2
+            },
+            "cache_degradation": {
+              "missed": 5
+            },
+            "payment_failure": {
+              "missed": 3
+            },
+            "traffic_spike": {
+              "missed": 1
+            },
+            "rate_limit_exhaustion": {
+              "missed": 1
+            },
+            "deployment_regression": {
+              "missed": 2
+            },
+            "network_latency": {
+              "missed": 3
+            },
+            "cascading_failure": {
+              "missed": 8
+            }
+          },
+          "false_alerts": 0,
+          "false_alerts_per_service_hour": 0.0
+        },
+        "tree": {
+          "algorithm": "tree",
+          "threshold": 1.01,
+          "eligible": 6930,
+          "excluded_active": 286,
+          "matrix": [
+            [
+              6814,
+              0
+            ],
+            [
+              116,
+              0
+            ]
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "average_precision": 0.019086759574065117,
+          "roc_auc": 0.5354898130623563,
+          "brier": 0.01663314638321629,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 6898,
+              "predicted": 0.01618719465001059,
+              "observed": 0.016816468541606264
+            },
+            {
+              "bin": 1,
+              "n": 32,
+              "predicted": 0.1568627450980392,
+              "observed": 0.0
+            }
+          ],
+          "ece": 0.001350698289662947,
+          "leads": {
+            "0": 58
+          },
+          "by_run_category": {
+            "cpu_saturation": {
+              "missed": 2
+            },
+            "memory_pressure": {
+              "missed": 2
+            },
+            "database_pool_exhaustion": {
+              "missed": 8
+            },
+            "database_query_latency": {
+              "missed": 8
+            },
+            "database_deadlocks": {
+              "missed": 8
+            },
+            "api_timeout": {
+              "missed": 1
+            },
+            "downstream_failure": {
+              "missed": 4
+            },
+            "authentication_failure": {
+              "missed": 2
+            },
+            "cache_degradation": {
+              "missed": 5
+            },
+            "payment_failure": {
+              "missed": 3
+            },
+            "traffic_spike": {
+              "missed": 1
+            },
+            "rate_limit_exhaustion": {
+              "missed": 1
+            },
+            "deployment_regression": {
+              "missed": 2
+            },
+            "network_latency": {
+              "missed": 3
+            },
+            "cascading_failure": {
+              "missed": 8
+            }
+          },
+          "false_alerts": 0,
+          "false_alerts_per_service_hour": 0.0
+        }
+      },
+      "pressure": {
+        "prevalence": {
+          "algorithm": "prevalence",
+          "threshold": 1.01,
+          "eligible": 6636,
+          "excluded_active": 580,
+          "matrix": [
+            [
+              5936,
+              0
+            ],
+            [
+              700,
+              0
+            ]
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "average_precision": 0.10480720741484463,
+          "roc_auc": 0.49925912110127074,
+          "brier": 0.09465484613111426,
+          "bins": [
+            {
+              "bin": 1,
+              "n": 6636,
+              "predicted": 0.12170593104088558,
+              "observed": 0.10548523206751055
+            }
+          ],
+          "ece": 0.016220698973375025,
+          "leads": {
+            "0": 377
+          },
+          "by_run_category": {
+            "memory_pressure": {
+              "missed": 68
+            },
+            "database_pool_exhaustion": {
+              "missed": 7
+            },
+            "database_deadlocks": {
+              "missed": 68
+            },
+            "api_timeout": {
+              "missed": 10
+            },
+            "authentication_failure": {
+              "missed": 67
+            },
+            "cache_degradation": {
+              "missed": 6
+            },
+            "traffic_spike": {
+              "missed": 71
+            },
+            "rate_limit_exhaustion": {
+              "missed": 7
+            },
+            "network_latency": {
+              "missed": 64
+            },
+            "cascading_failure": {
+              "missed": 9
+            }
+          },
+          "false_alerts": 0,
+          "false_alerts_per_service_hour": 0.0
+        },
+        "logistic": {
+          "algorithm": "logistic",
+          "threshold": 0.25,
+          "eligible": 6636,
+          "excluded_active": 580,
+          "matrix": [
+            [
+              5714,
+              222
+            ],
+            [
+              170,
+              530
+            ]
+          ],
+          "precision": 0.7047872340425532,
+          "recall": 0.7571428571428571,
+          "f1": 0.7300275482093664,
+          "fpr": 0.0373989218328841,
+          "average_precision": 0.6724398426388863,
+          "roc_auc": 0.9201193685021178,
+          "brier": 0.049296408663592764,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 5419,
+              "predicted": 0.031153408067848647,
+              "observed": 0.01568555083963831
+            },
+            {
+              "bin": 1,
+              "n": 399,
+              "predicted": 0.1356545817128499,
+              "observed": 0.13533834586466165
+            },
+            {
+              "bin": 2,
+              "n": 120,
+              "predicted": 0.24447966960124717,
+              "observed": 0.5
+            },
+            {
+              "bin": 3,
+              "n": 83,
+              "predicted": 0.3505381662600985,
+              "observed": 0.6746987951807228
+            },
+            {
+              "bin": 4,
+              "n": 71,
+              "predicted": 0.44902185393841604,
+              "observed": 0.5633802816901409
+            },
+            {
+              "bin": 5,
+              "n": 76,
+              "predicted": 0.5497600932098676,
+              "observed": 0.6710526315789473
+            },
+            {
+              "bin": 6,
+              "n": 80,
+              "predicted": 0.6537256763210699,
+              "observed": 0.7125
+            },
+            {
+              "bin": 7,
+              "n": 89,
+              "predicted": 0.7525581524294219,
+              "observed": 0.7640449438202247
+            },
+            {
+              "bin": 8,
+              "n": 117,
+              "predicted": 0.8519492851789799,
+              "observed": 0.7350427350427351
+            },
+            {
+              "bin": 9,
+              "n": 182,
+              "predicted": 0.954603523600566,
+              "observed": 0.7857142857142857
+            }
+          ],
+          "ece": 0.031493690106558635,
+          "leads": {
+            "5": 79,
+            "10": 161,
+            "0": 137
+          },
+          "by_run_category": {
+            "memory_pressure": {
+              "warned": 53,
+              "missed": 15
+            },
+            "database_pool_exhaustion": {
+              "missed": 7
+            },
+            "database_deadlocks": {
+              "warned": 51,
+              "missed": 17
+            },
+            "api_timeout": {
+              "missed": 10
+            },
+            "authentication_failure": {
+              "warned": 51,
+              "missed": 16
+            },
+            "cache_degradation": {
+              "missed": 6
+            },
+            "traffic_spike": {
+              "warned": 36,
+              "missed": 35
+            },
+            "rate_limit_exhaustion": {
+              "missed": 7
+            },
+            "network_latency": {
+              "warned": 49,
+              "missed": 15
+            },
+            "cascading_failure": {
+              "missed": 9
+            }
+          },
+          "false_alerts": 125,
+          "false_alerts_per_service_hour": 12.472283813747229
+        },
+        "tree": {
+          "algorithm": "tree",
+          "threshold": 0.4,
+          "eligible": 6636,
+          "excluded_active": 580,
+          "matrix": [
+            [
+              5709,
+              227
+            ],
+            [
+              139,
+              561
+            ]
+          ],
+          "precision": 0.7119289340101523,
+          "recall": 0.8014285714285714,
+          "f1": 0.7540322580645161,
+          "fpr": 0.03824123989218329,
+          "average_precision": 0.7282882618521985,
+          "roc_auc": 0.9343700664227955,
+          "brier": 0.042285953330182584,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 5349,
+              "predicted": 0.017652271411934626,
+              "observed": 0.01252570573939054
+            },
+            {
+              "bin": 1,
+              "n": 457,
+              "predicted": 0.13536708077784493,
+              "observed": 0.12910284463894967
+            },
+            {
+              "bin": 2,
+              "n": 42,
+              "predicted": 0.20161290322580644,
+              "observed": 0.30952380952380953
+            },
+            {
+              "bin": 4,
+              "n": 59,
+              "predicted": 0.4356964947451552,
+              "observed": 0.576271186440678
+            },
+            {
+              "bin": 5,
+              "n": 25,
+              "predicted": 0.5222222222222223,
+              "observed": 0.68
+            },
+            {
+              "bin": 6,
+              "n": 318,
+              "predicted": 0.657779355543314,
+              "observed": 0.6226415094339622
+            },
+            {
+              "bin": 7,
+              "n": 54,
+              "predicted": 0.7647058823529412,
+              "observed": 0.6111111111111112
+            },
+            {
+              "bin": 8,
+              "n": 315,
+              "predicted": 0.8729075607561779,
+              "observed": 0.834920634920635
+            },
+            {
+              "bin": 9,
+              "n": 17,
+              "predicted": 0.9259259259259259,
+              "observed": 0.9411764705882353
+            }
+          ],
+          "ece": 0.011866856332760375,
+          "leads": {
+            "5": 49,
+            "10": 197,
+            "0": 131
+          },
+          "by_run_category": {
+            "memory_pressure": {
+              "warned": 53,
+              "missed": 15
+            },
+            "database_pool_exhaustion": {
+              "missed": 6,
+              "warned": 1
+            },
+            "database_deadlocks": {
+              "warned": 53,
+              "missed": 15
+            },
+            "api_timeout": {
+              "missed": 9,
+              "warned": 1
+            },
+            "authentication_failure": {
+              "warned": 48,
+              "missed": 19
+            },
+            "cache_degradation": {
+              "missed": 6
+            },
+            "traffic_spike": {
+              "warned": 42,
+              "missed": 29
+            },
+            "rate_limit_exhaustion": {
+              "missed": 7
+            },
+            "network_latency": {
+              "warned": 47,
+              "missed": 17
+            },
+            "cascading_failure": {
+              "warned": 1,
+              "missed": 8
+            }
+          },
+          "false_alerts": 151,
+          "false_alerts_per_service_hour": 15.066518847006652
+        }
+      }
+    }
+  },
+  "comparison": {
+    "degradation": {
+      "prevalence": {
+        "algorithm": "prevalence",
+        "threshold": 1.01,
+        "eligible": 6872,
+        "excluded_active": 344,
+        "matrix": [
+          [
+            6756,
+            0
+          ],
+          [
+            116,
+            0
+          ]
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "average_precision": 0.03643334286795853,
+        "roc_auc": 0.7195341050611461,
+        "brier": 0.016402321712447047,
+        "bins": [
+          {
+            "bin": 0,
+            "n": 6872,
+            "predicted": 0.017020232470835894,
+            "observed": 0.016880093131548313
+          }
+        ],
+        "ece": 0.0001401393392875816,
+        "leads": {
+          "0": 58
+        },
+        "by_run_category": {
+          "cpu_saturation": {
+            "missed": 2
+          },
+          "memory_pressure": {
+            "missed": 2
+          },
+          "database_pool_exhaustion": {
+            "missed": 8
+          },
+          "database_query_latency": {
+            "missed": 8
+          },
+          "database_deadlocks": {
+            "missed": 8
+          },
+          "api_timeout": {
+            "missed": 1
+          },
+          "downstream_failure": {
+            "missed": 4
+          },
+          "authentication_failure": {
+            "missed": 2
+          },
+          "cache_degradation": {
+            "missed": 5
+          },
+          "payment_failure": {
+            "missed": 3
+          },
+          "traffic_spike": {
+            "missed": 1
+          },
+          "rate_limit_exhaustion": {
+            "missed": 1
+          },
+          "deployment_regression": {
+            "missed": 2
+          },
+          "network_latency": {
+            "missed": 3
+          },
+          "cascading_failure": {
+            "missed": 8
+          }
+        },
+        "false_alerts": 0,
+        "false_alerts_per_service_hour": 0.0
+      },
+      "logistic": {
+        "algorithm": "logistic",
+        "threshold": 1.01,
+        "eligible": 6872,
+        "excluded_active": 344,
+        "matrix": [
+          [
+            6756,
+            0
+          ],
+          [
+            116,
+            0
+          ]
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "average_precision": 0.01656093528273723,
+        "roc_auc": 0.4774478879565546,
+        "brier": 0.016681145373886853,
+        "bins": [
+          {
+            "bin": 0,
+            "n": 6872,
+            "predicted": 0.016934881025782465,
+            "observed": 0.016880093131548313
+          }
+        ],
+        "ece": 5.478789423415259e-05,
+        "leads": {
+          "0": 58
+        },
+        "by_run_category": {
+          "cpu_saturation": {
+            "missed": 2
+          },
+          "memory_pressure": {
+            "missed": 2
+          },
+          "database_pool_exhaustion": {
+            "missed": 8
+          },
+          "database_query_latency": {
+            "missed": 8
+          },
+          "database_deadlocks": {
+            "missed": 8
+          },
+          "api_timeout": {
+            "missed": 1
+          },
+          "downstream_failure": {
+            "missed": 4
+          },
+          "authentication_failure": {
+            "missed": 2
+          },
+          "cache_degradation": {
+            "missed": 5
+          },
+          "payment_failure": {
+            "missed": 3
+          },
+          "traffic_spike": {
+            "missed": 1
+          },
+          "rate_limit_exhaustion": {
+            "missed": 1
+          },
+          "deployment_regression": {
+            "missed": 2
+          },
+          "network_latency": {
+            "missed": 3
+          },
+          "cascading_failure": {
+            "missed": 8
+          }
+        },
+        "false_alerts": 0,
+        "false_alerts_per_service_hour": 0.0
+      },
+      "tree": {
+        "algorithm": "tree",
+        "threshold": 1.01,
+        "eligible": 6872,
+        "excluded_active": 344,
+        "matrix": [
+          [
+            6756,
+            0
+          ],
+          [
+            116,
+            0
+          ]
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "average_precision": 0.019212413722458552,
+        "roc_auc": 0.5554022222902757,
+        "brier": 0.016811268920680668,
+        "bins": [
+          {
+            "bin": 0,
+            "n": 6842,
+            "predicted": 0.01604891140450357,
+            "observed": 0.016954106986261326
+          },
+          {
+            "bin": 1,
+            "n": 30,
+            "predicted": 0.15686274509803924,
+            "observed": 0.0
+          }
+        ],
+        "ece": 0.00158603470944816,
+        "leads": {
+          "0": 58
+        },
+        "by_run_category": {
+          "cpu_saturation": {
+            "missed": 2
+          },
+          "memory_pressure": {
+            "missed": 2
+          },
+          "database_pool_exhaustion": {
+            "missed": 8
+          },
+          "database_query_latency": {
+            "missed": 8
+          },
+          "database_deadlocks": {
+            "missed": 8
+          },
+          "api_timeout": {
+            "missed": 1
+          },
+          "downstream_failure": {
+            "missed": 4
+          },
+          "authentication_failure": {
+            "missed": 2
+          },
+          "cache_degradation": {
+            "missed": 5
+          },
+          "payment_failure": {
+            "missed": 3
+          },
+          "traffic_spike": {
+            "missed": 1
+          },
+          "rate_limit_exhaustion": {
+            "missed": 1
+          },
+          "deployment_regression": {
+            "missed": 2
+          },
+          "network_latency": {
+            "missed": 3
+          },
+          "cascading_failure": {
+            "missed": 8
+          }
+        },
+        "false_alerts": 0,
+        "false_alerts_per_service_hour": 0.0
+      }
+    },
+    "pressure": {
+      "prevalence": {
+        "algorithm": "prevalence",
+        "threshold": 1.01,
+        "eligible": 6474,
+        "excluded_active": 742,
+        "matrix": [
+          [
+            5594,
+            0
+          ],
+          [
+            880,
+            0
+          ]
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "average_precision": 0.14097978248939852,
+        "roc_auc": 0.5171815581629668,
+        "brier": 0.11760476858578693,
+        "bins": [
+          {
+            "bin": 1,
+            "n": 6474,
+            "predicted": 0.12168847314830936,
+            "observed": 0.13592832869941304
+          }
+        ],
+        "ece": 0.014239855551103686,
+        "leads": {
+          "0": 470
+        },
+        "by_run_category": {
+          "cpu_saturation": {
+            "missed": 64
+          },
+          "memory_pressure": {
+            "missed": 9
+          },
+          "database_query_latency": {
+            "missed": 74
+          },
+          "database_deadlocks": {
+            "missed": 7
+          },
+          "downstream_failure": {
+            "missed": 66
+          },
+          "authentication_failure": {
+            "missed": 10
+          },
+          "payment_failure": {
+            "missed": 64
+          },
+          "traffic_spike": {
+            "missed": 30
+          },
+          "deployment_regression": {
+            "missed": 68
+          },
+          "network_latency": {
+            "missed": 11
+          },
+          "healthy": {
+            "missed": 67
+          }
+        },
+        "false_alerts": 0,
+        "false_alerts_per_service_hour": 0.0
+      },
+      "logistic": {
+        "algorithm": "logistic",
+        "threshold": 0.25,
+        "eligible": 6474,
+        "excluded_active": 742,
+        "matrix": [
+          [
+            5310,
+            284
+          ],
+          [
+            202,
+            678
+          ]
+        ],
+        "precision": 0.7047817047817048,
+        "recall": 0.7704545454545455,
+        "f1": 0.7361563517915309,
+        "fpr": 0.05076868072935288,
+        "average_precision": 0.6867533924875997,
+        "roc_auc": 0.9199302418175317,
+        "brier": 0.06097977465548119,
+        "bins": [
+          {
+            "bin": 0,
+            "n": 5040,
+            "predicted": 0.031959833602911644,
+            "observed": 0.020436507936507937
+          },
+          {
+            "bin": 1,
+            "n": 399,
+            "predicted": 0.13757586527848728,
+            "observed": 0.16290726817042606
+          },
+          {
+            "bin": 2,
+            "n": 137,
+            "predicted": 0.24676983051573376,
+            "observed": 0.45255474452554745
+          },
+          {
+            "bin": 3,
+            "n": 110,
+            "predicted": 0.3507135689084327,
+            "observed": 0.5909090909090909
+          },
+          {
+            "bin": 4,
+            "n": 78,
+            "predicted": 0.45091808191764754,
+            "observed": 0.7307692307692307
+          },
+          {
+            "bin": 5,
+            "n": 100,
+            "predicted": 0.5479545232905345,
+            "observed": 0.71
+          },
+          {
+            "bin": 6,
+            "n": 91,
+            "predicted": 0.6478589859033396,
+            "observed": 0.6703296703296703
+          },
+          {
+            "bin": 7,
+            "n": 139,
+            "predicted": 0.7541655282796926,
+            "observed": 0.7266187050359713
+          },
+          {
+            "bin": 8,
+            "n": 159,
+            "predicted": 0.8540072583095543,
+            "observed": 0.7861635220125787
+          },
+          {
+            "bin": 9,
+            "n": 221,
+            "predicted": 0.9479563841681778,
+            "observed": 0.7692307692307693
+          }
+        ],
+        "ece": 0.0335173192337666,
+        "leads": {
+          "5": 103,
+          "10": 207,
+          "0": 160
+        },
+        "by_run_category": {
+          "cpu_saturation": {
+            "warned": 49,
+            "missed": 15
+          },
+          "memory_pressure": {
+            "missed": 9
+          },
+          "database_query_latency": {
+            "warned": 55,
+            "missed": 19
+          },
+          "database_deadlocks": {
+            "missed": 7
+          },
+          "downstream_failure": {
+            "warned": 51,
+            "missed": 15
+          },
+          "authentication_failure": {
+            "missed": 10
+          },
+          "payment_failure": {
+            "warned": 51,
+            "missed": 13
+          },
+          "traffic_spike": {
+            "missed": 24,
+            "warned": 6
+          },
+          "deployment_regression": {
+            "warned": 52,
+            "missed": 16
+          },
+          "network_latency": {
+            "missed": 11
+          },
+          "healthy": {
+            "warned": 46,
+            "missed": 21
+          }
+        },
+        "false_alerts": 166,
+        "false_alerts_per_service_hour": 16.56319290465632
+      },
+      "tree": {
+        "algorithm": "tree",
+        "threshold": 0.4,
+        "eligible": 6474,
+        "excluded_active": 742,
+        "matrix": [
+          [
+            5299,
+            295
+          ],
+          [
+            156,
+            724
+          ]
+        ],
+        "precision": 0.7105004906771345,
+        "recall": 0.8227272727272728,
+        "f1": 0.7625065824117957,
+        "fpr": 0.05273507329281373,
+        "average_precision": 0.7273152339123758,
+        "roc_auc": 0.9223079923294439,
+        "brier": 0.0526699704720023,
+        "bins": [
+          {
+            "bin": 0,
+            "n": 4995,
+            "predicted": 0.01771116624412011,
+            "observed": 0.01921921921921922
+          },
+          {
+            "bin": 1,
+            "n": 421,
+            "predicted": 0.1337904875715437,
+            "observed": 0.1163895486935867
+          },
+          {
+            "bin": 2,
+            "n": 39,
+            "predicted": 0.20161290322580636,
+            "observed": 0.28205128205128205
+          },
+          {
+            "bin": 4,
+            "n": 61,
+            "predicted": 0.43762853281626407,
+            "observed": 0.47540983606557374
+          },
+          {
+            "bin": 5,
+            "n": 37,
+            "predicted": 0.5222222222222223,
+            "observed": 0.5135135135135135
+          },
+          {
+            "bin": 6,
+            "n": 420,
+            "predicted": 0.657374604111018,
+            "observed": 0.638095238095238
+          },
+          {
+            "bin": 7,
+            "n": 69,
+            "predicted": 0.7647058823529412,
+            "observed": 0.7391304347826086
+          },
+          {
+            "bin": 8,
+            "n": 396,
+            "predicted": 0.87495290909115,
+            "observed": 0.8207070707070707
+          },
+          {
+            "bin": 9,
+            "n": 36,
+            "predicted": 0.925925925925926,
+            "observed": 0.8888888888888888
+          }
+        ],
+        "ece": 0.00823281175707026,
+        "leads": {
+          "5": 64,
+          "10": 246,
+          "0": 160
+        },
+        "by_run_category": {
+          "cpu_saturation": {
+            "warned": 48,
+            "missed": 16
+          },
+          "memory_pressure": {
+            "missed": 9
+          },
+          "database_query_latency": {
+            "warned": 57,
+            "missed": 17
+          },
+          "database_deadlocks": {
+            "missed": 7
+          },
+          "downstream_failure": {
+            "warned": 50,
+            "missed": 16
+          },
+          "authentication_failure": {
+            "missed": 10
+          },
+          "payment_failure": {
+            "warned": 54,
+            "missed": 10
+          },
+          "traffic_spike": {
+            "missed": 25,
+            "warned": 5
+          },
+          "deployment_regression": {
+            "warned": 49,
+            "missed": 19
+          },
+          "network_latency": {
+            "missed": 11
+          },
+          "healthy": {
+            "warned": 47,
+            "missed": 20
+          }
+        },
+        "false_alerts": 190,
+        "false_alerts_per_service_hour": 18.957871396895786
+      }
+    }
+  },
+  "forecasts": {
+    "5": {
+      "latency_ms": {
+        "persistence": {
+          "n": 7216,
+          "mae": 9.590199556541021,
+          "rmse": 24.032777074057684
+        },
+        "average": {
+          "n": 7216,
+          "mae": 13.460840031411678,
+          "rmse": 34.26730812915164
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 19.786194567627494,
+          "rmse": 50.501390014293975
+        }
+      },
+      "error_pct": {
+        "persistence": {
+          "n": 7216,
+          "mae": 0.6768223622161418,
+          "rmse": 2.654168225054802
+        },
+        "average": {
+          "n": 7216,
+          "mae": 1.1969170191583862,
+          "rmse": 3.7298705725751597
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 1.7566400848616355,
+          "rmse": 5.479704153602283
+        }
+      },
+      "requests_per_second": {
+        "persistence": {
+          "n": 7216,
+          "mae": 2.694817073170732,
+          "rmse": 3.944001732682906
+        },
+        "average": {
+          "n": 7216,
+          "mae": 2.5573170731707315,
+          "rmse": 3.3319052742892703
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 2.3350886917960088,
+          "rmse": 3.1036670964644832
+        }
+      },
+      "cpu_pct": {
+        "persistence": {
+          "n": 7216,
+          "mae": 11.113593403547672,
+          "rmse": 13.623288372218228
+        },
+        "average": {
+          "n": 7216,
+          "mae": 8.751598992978566,
+          "rmse": 10.395251340950551
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 11.073004434589802,
+          "rmse": 13.640837757977618
+        }
+      },
+      "memory_pct": {
+        "persistence": {
+          "n": 7216,
+          "mae": 9.014819844789356,
+          "rmse": 11.062628765833328
+        },
+        "average": {
+          "n": 7216,
+          "mae": 7.150610910938655,
+          "rmse": 8.507865613974387
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 9.135544623059866,
+          "rmse": 11.300117017500384
+        }
+      },
+      "pool_pct": {
+        "persistence": {
+          "n": 656,
+          "mae": 7.432576219512196,
+          "rmse": 9.39247171129948
+        },
+        "average": {
+          "n": 656,
+          "mae": 6.498780487804879,
+          "rmse": 8.19541479860574
+        },
+        "seasonal": {
+          "n": 656,
+          "mae": 8.14716463414634,
+          "rmse": 10.951939033685358
+        }
+      }
+    },
+    "10": {
+      "latency_ms": {
+        "persistence": {
+          "n": 7216,
+          "mae": 12.099107538802661,
+          "rmse": 32.59121360277944
+        },
+        "average": {
+          "n": 7216,
+          "mae": 15.459499953806358,
+          "rmse": 39.30360544271295
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 20.029592572062086,
+          "rmse": 50.91552155373341
+        }
+      },
+      "error_pct": {
+        "persistence": {
+          "n": 7216,
+          "mae": 0.9427191628254328,
+          "rmse": 3.5805213298456335
+        },
+        "average": {
+          "n": 7216,
+          "mae": 1.4105986984062253,
+          "rmse": 4.274163801486783
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 1.7824346643463764,
+          "rmse": 5.52952599414006
+        }
+      },
+      "requests_per_second": {
+        "persistence": {
+          "n": 7216,
+          "mae": 3.5129988913525505,
+          "rmse": 5.001651057777762
+        },
+        "average": {
+          "n": 7216,
+          "mae": 2.640548780487805,
+          "rmse": 3.3972500944132933
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 2.3148004434589797,
+          "rmse": 3.081442559636157
+        }
+      },
+      "cpu_pct": {
+        "persistence": {
+          "n": 7216,
+          "mae": 11.115573725055432,
+          "rmse": 13.656534479143835
+        },
+        "average": {
+          "n": 7216,
+          "mae": 8.723424565779748,
+          "rmse": 10.400575889891215
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 11.089714523281597,
+          "rmse": 13.673109197729596
+        }
+      },
+      "memory_pct": {
+        "persistence": {
+          "n": 7216,
+          "mae": 9.069684035476719,
+          "rmse": 11.143330901775936
+        },
+        "average": {
+          "n": 7216,
+          "mae": 7.164719835550628,
+          "rmse": 8.545434604124644
+        },
+        "seasonal": {
+          "n": 7216,
+          "mae": 9.138643292682929,
+          "rmse": 11.291553319714309
+        }
+      },
+      "pool_pct": {
+        "persistence": {
+          "n": 656,
+          "mae": 8.170792682926828,
+          "rmse": 10.236353021009569
+        },
+        "average": {
+          "n": 656,
+          "mae": 6.57141768292683,
+          "rmse": 8.491465253780722
+        },
+        "seasonal": {
+          "n": 656,
+          "mae": 8.120320121951218,
+          "rmse": 10.925317912715514
+        }
+      }
+    }
+  },
+  "by_profile": {
+    "steady": {
+      "5": {
+        "latency_ms": {
+          "persistence": {
+            "n": 2255,
+            "mae": 10.387317073170733,
+            "rmse": 26.385625924589558
+          },
+          "average": {
+            "n": 2255,
+            "mae": 15.605606799704361,
+            "rmse": 37.96409164240032
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 21.669569844789358,
+            "rmse": 54.251724014009355
+          }
+        },
+        "error_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 0.7349560390767181,
+            "rmse": 2.8785952356911384
+          },
+          "average": {
+            "n": 2255,
+            "mae": 1.3544857009556661,
+            "rmse": 3.9611047357994815
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 1.875058830149852,
+            "rmse": 5.636325305555093
+          }
+        },
+        "requests_per_second": {
+          "persistence": {
+            "n": 2255,
+            "mae": 1.707671840354767,
+            "rmse": 2.0980151109477183
+          },
+          "average": {
+            "n": 2255,
+            "mae": 1.3506873614190689,
+            "rmse": 1.5982069899283466
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 1.7167184035476717,
+            "rmse": 2.0991393020265803
+          }
+        },
+        "cpu_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 11.199241685144125,
+            "rmse": 13.751876522626642
+          },
+          "average": {
+            "n": 2255,
+            "mae": 8.924454545454546,
+            "rmse": 10.466783677572204
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 11.309108647450111,
+            "rmse": 13.815191744121009
+          }
+        },
+        "memory_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 8.854749445676275,
+            "rmse": 10.831723458528652
+          },
+          "average": {
+            "n": 2255,
+            "mae": 7.064938654841094,
+            "rmse": 8.306236949079276
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 8.944691796008868,
+            "rmse": 10.996780036681933
+          }
+        },
+        "pool_pct": {
+          "persistence": {
+            "n": 205,
+            "mae": 7.764975609756099,
+            "rmse": 10.152832069151458
+          },
+          "average": {
+            "n": 205,
+            "mae": 7.3570569105691055,
+            "rmse": 10.113767334771797
+          },
+          "seasonal": {
+            "n": 205,
+            "mae": 9.157658536585364,
+            "rmse": 13.733366737665587
+          }
+        }
+      },
+      "10": {
+        "latency_ms": {
+          "persistence": {
+            "n": 2255,
+            "mae": 13.827787139689576,
+            "rmse": 36.780699038075525
+          },
+          "average": {
+            "n": 2255,
+            "mae": 17.816326681448633,
+            "rmse": 43.152033168502165
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 22.27419512195122,
+            "rmse": 55.24029911925643
+          }
+        },
+        "error_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 1.0388092547647392,
+            "rmse": 3.8354639198509646
+          },
+          "average": {
+            "n": 2255,
+            "mae": 1.5884915530530173,
+            "rmse": 4.5053282224971785
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 1.9467100116082001,
+            "rmse": 5.7703773688701006
+          }
+        },
+        "requests_per_second": {
+          "persistence": {
+            "n": 2255,
+            "mae": 1.7182261640798229,
+            "rmse": 2.1229816291675028
+          },
+          "average": {
+            "n": 2255,
+            "mae": 1.3674205469327423,
+            "rmse": 1.6118613675634172
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 1.7154767184035478,
+            "rmse": 2.09967160350662
+          }
+        },
+        "cpu_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 11.334350332594235,
+            "rmse": 13.838582230036149
+          },
+          "average": {
+            "n": 2255,
+            "mae": 8.828843311160385,
+            "rmse": 10.399471218873362
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 11.28441241685144,
+            "rmse": 13.788031480469943
+          }
+        },
+        "memory_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 9.148736141906875,
+            "rmse": 11.090665526386674
+          },
+          "average": {
+            "n": 2255,
+            "mae": 7.0620739098300085,
+            "rmse": 8.296830370128545
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 8.939995565410198,
+            "rmse": 10.974235456654515
+          }
+        },
+        "pool_pct": {
+          "persistence": {
+            "n": 205,
+            "mae": 8.635560975609756,
+            "rmse": 11.441578839542357
+          },
+          "average": {
+            "n": 205,
+            "mae": 7.684308943089431,
+            "rmse": 10.862566583976731
+          },
+          "seasonal": {
+            "n": 205,
+            "mae": 9.128975609756097,
+            "rmse": 13.700402379705993
+          }
+        }
+      }
+    },
+    "burst": {
+      "5": {
+        "latency_ms": {
+          "persistence": {
+            "n": 2706,
+            "mae": 9.175358462675536,
+            "rmse": 22.669529029412438
+          },
+          "average": {
+            "n": 2706,
+            "mae": 12.68500800689825,
+            "rmse": 32.60293988385992
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 19.28768662232077,
+            "rmse": 49.102430411922825
+          }
+        },
+        "error_pct": {
+          "persistence": {
+            "n": 2706,
+            "mae": 0.6608716112230654,
+            "rmse": 2.552968102483198
+          },
+          "average": {
+            "n": 2706,
+            "mae": 1.1401311796959257,
+            "rmse": 3.644641352367958
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 1.7294288476077377,
+            "rmse": 5.4549147495981485
+          }
+        },
+        "requests_per_second": {
+          "persistence": {
+            "n": 2706,
+            "mae": 4.166888396156688,
+            "rmse": 5.694517013820817
+          },
+          "average": {
+            "n": 2706,
+            "mae": 3.866949987681695,
+            "rmse": 4.563446542460863
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 1.9775314116777531,
+            "rmse": 2.6147627959215916
+          }
+        },
+        "cpu_pct": {
+          "persistence": {
+            "n": 2706,
+            "mae": 11.032623798965261,
+            "rmse": 13.591539434445178
+          },
+          "average": {
+            "n": 2706,
+            "mae": 8.719058881497906,
+            "rmse": 10.473686627496285
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 10.964397634885438,
+            "rmse": 13.673754730888755
+          }
+        },
+        "memory_pct": {
+          "persistence": {
+            "n": 2706,
+            "mae": 9.184822616407981,
+            "rmse": 11.23073636753105
+          },
+          "average": {
+            "n": 2706,
+            "mae": 7.194621212121212,
+            "rmse": 8.478770712625844
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 9.156851441241685,
+            "rmse": 11.184816217584364
+          }
+        },
+        "pool_pct": {
+          "persistence": {
+            "n": 246,
+            "mae": 7.4869512195121946,
+            "rmse": 9.248222923122709
+          },
+          "average": {
+            "n": 246,
+            "mae": 6.400155826558266,
+            "rmse": 7.429651596358345
+          },
+          "seasonal": {
+            "n": 246,
+            "mae": 7.997764227642277,
+            "rmse": 9.747783884063418
+          }
+        }
+      },
+      "10": {
+        "latency_ms": {
+          "persistence": {
+            "n": 2706,
+            "mae": 11.349334811529934,
+            "rmse": 30.422606587442164
+          },
+          "average": {
+            "n": 2706,
+            "mae": 14.732374353288991,
+            "rmse": 38.039623451248325
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 19.43329268292683,
+            "rmse": 49.324511852751215
+          }
+        },
+        "error_pct": {
+          "persistence": {
+            "n": 2706,
+            "mae": 0.9179556159816924,
+            "rmse": 3.464782286906192
+          },
+          "average": {
+            "n": 2706,
+            "mae": 1.362883446680356,
+            "rmse": 4.239208095520899
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 1.742572012555162,
+            "rmse": 5.472987923787267
+          }
+        },
+        "requests_per_second": {
+          "persistence": {
+            "n": 2706,
+            "mae": 6.151219512195122,
+            "rmse": 7.475124551857297
+          },
+          "average": {
+            "n": 2706,
+            "mae": 3.783752155703375,
+            "rmse": 4.47396054810021
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 1.9396156688839616,
+            "rmse": 2.566965648110806
+          }
+        },
+        "cpu_pct": {
+          "persistence": {
+            "n": 2706,
+            "mae": 11.05140798226164,
+            "rmse": 13.642809816243417
+          },
+          "average": {
+            "n": 2706,
+            "mae": 8.70338999753634,
+            "rmse": 10.535042728607523
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 11.02811529933481,
+            "rmse": 13.773734771264838
+          }
+        },
+        "memory_pct": {
+          "persistence": {
+            "n": 2706,
+            "mae": 8.900949741315596,
+            "rmse": 10.955059104934534
+          },
+          "average": {
+            "n": 2706,
+            "mae": 7.216080931263857,
+            "rmse": 8.512529431261878
+          },
+          "seasonal": {
+            "n": 2706,
+            "mae": 9.165561714708057,
+            "rmse": 11.190680298169823
+          }
+        },
+        "pool_pct": {
+          "persistence": {
+            "n": 246,
+            "mae": 8.35560975609756,
+            "rmse": 10.172187332228562
+          },
+          "average": {
+            "n": 246,
+            "mae": 6.440169376693767,
+            "rmse": 7.474936518780695
+          },
+          "seasonal": {
+            "n": 246,
+            "mae": 7.998414634146341,
+            "rmse": 9.751901982506938
+          }
+        }
+      }
+    },
+    "diurnal": {
+      "5": {
+        "latency_ms": {
+          "persistence": {
+            "n": 2255,
+            "mae": 9.290891352549888,
+            "rmse": 23.137581665366582
+          },
+          "average": {
+            "n": 2255,
+            "mae": 12.247071692535107,
+            "rmse": 32.261131713271304
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 18.501028824833703,
+            "rmse": 48.215571068703035
+          }
+        },
+        "error_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 0.6378295865472575,
+            "rmse": 2.5367819780876077
+          },
+          "average": {
+            "n": 2255,
+            "mae": 1.107491344716059,
+            "rmse": 3.58995082546783
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 1.670874824278096,
+            "rmse": 5.348965086324523
+          }
+        },
+        "requests_per_second": {
+          "persistence": {
+            "n": 2255,
+            "mae": 1.9154767184035475,
+            "rmse": 2.542003679206578
+          },
+          "average": {
+            "n": 2255,
+            "mae": 2.1923872875092387,
+            "rmse": 2.825027083789442
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 3.382527716186253,
+            "rmse": 4.267789948220109
+          }
+        },
+        "cpu_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 11.125108647450112,
+            "rmse": 13.531840765435746
+          },
+          "average": {
+            "n": 2255,
+            "mae": 8.61779157427938,
+            "rmse": 10.227644253425336
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 10.967228381374722,
+            "rmse": 13.424099601495243
+          }
+        },
+        "memory_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 8.970886917960089,
+            "rmse": 11.087833709234475
+          },
+          "average": {
+            "n": 2255,
+            "mae": 7.183470805617147,
+            "rmse": 8.738824392699795
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 9.300829268292684,
+            "rmse": 11.72890254835948
+          }
+        },
+        "pool_pct": {
+          "persistence": {
+            "n": 205,
+            "mae": 7.034926829268292,
+            "rmse": 8.751212933352612
+          },
+          "average": {
+            "n": 205,
+            "mae": 5.7588536585365855,
+            "rmse": 6.811716288428192
+          },
+          "seasonal": {
+            "n": 205,
+            "mae": 7.315951219512195,
+            "rmse": 9.010848394046356
+          }
+        }
+      },
+      "10": {
+        "latency_ms": {
+          "persistence": {
+            "n": 2255,
+            "mae": 11.270155210643017,
+            "rmse": 30.586553279304955
+          },
+          "average": {
+            "n": 2255,
+            "mae": 13.97522394678492,
+            "rmse": 36.67098816773052
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 18.500549889135257,
+            "rmse": 48.21482616461722
+          }
+        },
+        "error_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 0.8763453270986152,
+            "rmse": 3.450794480096625
+          },
+          "average": {
+            "n": 2255,
+            "mae": 1.289964145830476,
+            "rmse": 4.073828558152924
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 1.6659944992340094,
+            "rmse": 5.347946666498484
+          }
+        },
+        "requests_per_second": {
+          "persistence": {
+            "n": 2255,
+            "mae": 2.141906873614191,
+            "rmse": 2.914242113370761
+          },
+          "average": {
+            "n": 2255,
+            "mae": 2.5418329637841834,
+            "rmse": 3.211619778457539
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 3.364345898004435,
+            "rmse": 4.250779503315752
+          }
+        },
+        "cpu_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 10.97379600886918,
+            "rmse": 13.488703383944816
+          },
+          "average": {
+            "n": 2255,
+            "mae": 8.642047302291203,
+            "rmse": 10.238006656960017
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 10.968935698447893,
+            "rmse": 13.4344256617211
+          }
+        },
+        "memory_pct": {
+          "persistence": {
+            "n": 2255,
+            "mae": 9.193113082039911,
+            "rmse": 11.416540179380345
+          },
+          "average": {
+            "n": 2255,
+            "mae": 7.205732446415373,
+            "rmse": 8.825251569353698
+          },
+          "seasonal": {
+            "n": 2255,
+            "mae": 9.304988913525499,
+            "rmse": 11.716907863815232
+          }
+        },
+        "pool_pct": {
+          "persistence": {
+            "n": 205,
+            "mae": 7.484243902439024,
+            "rmse": 8.956983513356302
+          },
+          "average": {
+            "n": 205,
+            "mae": 5.6160243902439015,
+            "rmse": 6.75951026011793
+          },
+          "seasonal": {
+            "n": 205,
+            "mae": 7.257951219512195,
+            "rmse": 8.952077562383316
+          }
+        }
+      }
+    }
+  },
+  "releases": [
+    {
+      "version": "outlook-1",
+      "sha256": "de5edeb0cee4cd4dd83f080acc49f51687d0fa7bbc92441faf7ca5b54de71d2b",
+      "bytes": 13969,
+      "risks": {
+        "degradation": {
+          "algorithm": "prevalence",
+          "threshold": 1.01,
+          "eligible": 6872,
+          "excluded_active": 344,
+          "matrix": [
+            [
+              6756,
+              0
+            ],
+            [
+              116,
+              0
+            ]
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "average_precision": 0.03643334286795853,
+          "roc_auc": 0.7195341050611461,
+          "brier": 0.016402321712447047,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 6872,
+              "predicted": 0.017020232470835894,
+              "observed": 0.016880093131548313
+            }
+          ],
+          "ece": 0.0001401393392875816,
+          "leads": {
+            "0": 58
+          },
+          "by_run_category": {
+            "cpu_saturation": {
+              "missed": 2
+            },
+            "memory_pressure": {
+              "missed": 2
+            },
+            "database_pool_exhaustion": {
+              "missed": 8
+            },
+            "database_query_latency": {
+              "missed": 8
+            },
+            "database_deadlocks": {
+              "missed": 8
+            },
+            "api_timeout": {
+              "missed": 1
+            },
+            "downstream_failure": {
+              "missed": 4
+            },
+            "authentication_failure": {
+              "missed": 2
+            },
+            "cache_degradation": {
+              "missed": 5
+            },
+            "payment_failure": {
+              "missed": 3
+            },
+            "traffic_spike": {
+              "missed": 1
+            },
+            "rate_limit_exhaustion": {
+              "missed": 1
+            },
+            "deployment_regression": {
+              "missed": 2
+            },
+            "network_latency": {
+              "missed": 3
+            },
+            "cascading_failure": {
+              "missed": 8
+            }
+          },
+          "false_alerts": 0,
+          "false_alerts_per_service_hour": 0.0
+        },
+        "pressure": {
+          "algorithm": "tree",
+          "threshold": 0.4,
+          "eligible": 6474,
+          "excluded_active": 742,
+          "matrix": [
+            [
+              5299,
+              295
+            ],
+            [
+              156,
+              724
+            ]
+          ],
+          "precision": 0.7105004906771345,
+          "recall": 0.8227272727272728,
+          "f1": 0.7625065824117957,
+          "fpr": 0.05273507329281373,
+          "average_precision": 0.7273152339123758,
+          "roc_auc": 0.9223079923294439,
+          "brier": 0.0526699704720023,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 4995,
+              "predicted": 0.01771116624412011,
+              "observed": 0.01921921921921922
+            },
+            {
+              "bin": 1,
+              "n": 421,
+              "predicted": 0.1337904875715437,
+              "observed": 0.1163895486935867
+            },
+            {
+              "bin": 2,
+              "n": 39,
+              "predicted": 0.20161290322580636,
+              "observed": 0.28205128205128205
+            },
+            {
+              "bin": 4,
+              "n": 61,
+              "predicted": 0.43762853281626407,
+              "observed": 0.47540983606557374
+            },
+            {
+              "bin": 5,
+              "n": 37,
+              "predicted": 0.5222222222222223,
+              "observed": 0.5135135135135135
+            },
+            {
+              "bin": 6,
+              "n": 420,
+              "predicted": 0.657374604111018,
+              "observed": 0.638095238095238
+            },
+            {
+              "bin": 7,
+              "n": 69,
+              "predicted": 0.7647058823529412,
+              "observed": 0.7391304347826086
+            },
+            {
+              "bin": 8,
+              "n": 396,
+              "predicted": 0.87495290909115,
+              "observed": 0.8207070707070707
+            },
+            {
+              "bin": 9,
+              "n": 36,
+              "predicted": 0.925925925925926,
+              "observed": 0.8888888888888888
+            }
+          ],
+          "ece": 0.00823281175707026,
+          "leads": {
+            "5": 64,
+            "10": 246,
+            "0": 160
+          },
+          "by_run_category": {
+            "cpu_saturation": {
+              "warned": 48,
+              "missed": 16
+            },
+            "memory_pressure": {
+              "missed": 9
+            },
+            "database_query_latency": {
+              "warned": 57,
+              "missed": 17
+            },
+            "database_deadlocks": {
+              "missed": 7
+            },
+            "downstream_failure": {
+              "warned": 50,
+              "missed": 16
+            },
+            "authentication_failure": {
+              "missed": 10
+            },
+            "payment_failure": {
+              "warned": 54,
+              "missed": 10
+            },
+            "traffic_spike": {
+              "missed": 25,
+              "warned": 5
+            },
+            "deployment_regression": {
+              "warned": 49,
+              "missed": 19
+            },
+            "network_latency": {
+              "missed": 11
+            },
+            "healthy": {
+              "warned": 47,
+              "missed": 20
+            }
+          },
+          "false_alerts": 190,
+          "false_alerts_per_service_hour": 18.957871396895786
+        }
+      }
+    },
+    {
+      "version": "outlook-2",
+      "sha256": "0f73e6842e636926ace414cbd8d267ef6b2bba5fdd8da8c74761b283d42a91e0",
+      "bytes": 13970,
+      "risks": {
+        "degradation": {
+          "algorithm": "prevalence",
+          "threshold": 1.01,
+          "eligible": 6872,
+          "excluded_active": 344,
+          "matrix": [
+            [
+              6756,
+              0
+            ],
+            [
+              116,
+              0
+            ]
+          ],
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "average_precision": 0.03643334286795853,
+          "roc_auc": 0.7195341050611461,
+          "brier": 0.016402321712447047,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 6872,
+              "predicted": 0.017020232470835894,
+              "observed": 0.016880093131548313
+            }
+          ],
+          "ece": 0.0001401393392875816,
+          "leads": {
+            "0": 58
+          },
+          "by_run_category": {
+            "cpu_saturation": {
+              "missed": 2
+            },
+            "memory_pressure": {
+              "missed": 2
+            },
+            "database_pool_exhaustion": {
+              "missed": 8
+            },
+            "database_query_latency": {
+              "missed": 8
+            },
+            "database_deadlocks": {
+              "missed": 8
+            },
+            "api_timeout": {
+              "missed": 1
+            },
+            "downstream_failure": {
+              "missed": 4
+            },
+            "authentication_failure": {
+              "missed": 2
+            },
+            "cache_degradation": {
+              "missed": 5
+            },
+            "payment_failure": {
+              "missed": 3
+            },
+            "traffic_spike": {
+              "missed": 1
+            },
+            "rate_limit_exhaustion": {
+              "missed": 1
+            },
+            "deployment_regression": {
+              "missed": 2
+            },
+            "network_latency": {
+              "missed": 3
+            },
+            "cascading_failure": {
+              "missed": 8
+            }
+          },
+          "false_alerts": 0,
+          "false_alerts_per_service_hour": 0.0
+        },
+        "pressure": {
+          "algorithm": "tree",
+          "threshold": 0.65,
+          "eligible": 6474,
+          "excluded_active": 742,
+          "matrix": [
+            [
+              5457,
+              137
+            ],
+            [
+              373,
+              507
+            ]
+          ],
+          "precision": 0.7872670807453416,
+          "recall": 0.5761363636363637,
+          "f1": 0.6653543307086615,
+          "fpr": 0.024490525563103323,
+          "average_precision": 0.7273152339123758,
+          "roc_auc": 0.9223079923294439,
+          "brier": 0.0526699704720023,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 4995,
+              "predicted": 0.01771116624412011,
+              "observed": 0.01921921921921922
+            },
+            {
+              "bin": 1,
+              "n": 421,
+              "predicted": 0.1337904875715437,
+              "observed": 0.1163895486935867
+            },
+            {
+              "bin": 2,
+              "n": 39,
+              "predicted": 0.20161290322580636,
+              "observed": 0.28205128205128205
+            },
+            {
+              "bin": 4,
+              "n": 61,
+              "predicted": 0.43762853281626407,
+              "observed": 0.47540983606557374
+            },
+            {
+              "bin": 5,
+              "n": 37,
+              "predicted": 0.5222222222222223,
+              "observed": 0.5135135135135135
+            },
+            {
+              "bin": 6,
+              "n": 420,
+              "predicted": 0.657374604111018,
+              "observed": 0.638095238095238
+            },
+            {
+              "bin": 7,
+              "n": 69,
+              "predicted": 0.7647058823529412,
+              "observed": 0.7391304347826086
+            },
+            {
+              "bin": 8,
+              "n": 396,
+              "predicted": 0.87495290909115,
+              "observed": 0.8207070707070707
+            },
+            {
+              "bin": 9,
+              "n": 36,
+              "predicted": 0.925925925925926,
+              "observed": 0.8888888888888888
+            }
+          ],
+          "ece": 0.00823281175707026,
+          "leads": {
+            "5": 210,
+            "10": 146,
+            "0": 114
+          },
+          "by_run_category": {
+            "cpu_saturation": {
+              "warned": 53,
+              "missed": 11
+            },
+            "memory_pressure": {
+              "missed": 9
+            },
+            "database_query_latency": {
+              "warned": 67,
+              "missed": 7
+            },
+            "database_deadlocks": {
+              "missed": 7
+            },
+            "downstream_failure": {
+              "warned": 58,
+              "missed": 8
+            },
+            "authentication_failure": {
+              "missed": 10
+            },
+            "payment_failure": {
+              "warned": 59,
+              "missed": 5
+            },
+            "traffic_spike": {
+              "missed": 29,
+              "warned": 1
+            },
+            "deployment_regression": {
+              "warned": 61,
+              "missed": 7
+            },
+            "network_latency": {
+              "missed": 11
+            },
+            "healthy": {
+              "warned": 57,
+              "missed": 10
+            }
+          },
+          "false_alerts": 106,
+          "false_alerts_per_service_hour": 10.57649667405765
+        }
+      }
+    }
+  ],
+  "methods": {
+    "5": {
+      "latency_ms": "persistence",
+      "error_pct": "persistence",
+      "requests_per_second": "seasonal",
+      "cpu_pct": "average",
+      "memory_pct": "average",
+      "pool_pct": "average"
+    },
+    "10": {
+      "latency_ms": "persistence",
+      "error_pct": "persistence",
+      "requests_per_second": "seasonal",
+      "cpu_pct": "average",
+      "memory_pct": "average",
+      "pool_pct": "average"
+    }
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "python": "3.12.4",
+  "fit_and_validation_s": 3.1497517000000244,
+  "total_s": 12.317134399999986,
+  "peak_mib": 206.453125
+}

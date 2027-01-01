@@ -1,0 +1,374 @@
+{
+  "cases": [
+    {
+      "case": "database_pool_exhaustion",
+      "resident_before": false,
+      "mode": "local_llm",
+      "status": "Local model selected cited findings",
+      "citation_resolved": 22,
+      "source_support_checks_passed": 22,
+      "full_report_sections": [
+        "Dependency and potential impact",
+        "Executive summary",
+        "Observed symptoms",
+        "Operator history",
+        "Ranked hypotheses",
+        "Recommended diagnostic steps",
+        "Recovery assessment",
+        "Runbook guidance",
+        "Supporting telemetry"
+      ],
+      "selected_sections": [
+        "Runbook guidance",
+        "Runbook guidance",
+        "Executive summary"
+      ],
+      "deterministic_sections": [
+        "Executive summary",
+        "Ranked hypotheses"
+      ],
+      "selected_top_candidate": false,
+      "expected_origin": "database",
+      "ranked_origin": "database",
+      "gaps_preserved": 5,
+      "deterministic_prepare_and_finish_ms": 34.53,
+      "finish_response_ms": 13156,
+      "provider_ms": 11983.957,
+      "load_ms": 7465.157,
+      "prompt_ms": 3695.682,
+      "decode_ms": 765.721,
+      "usage": {
+        "prompt_eval_count": 298,
+        "eval_count": 13
+      },
+      "tokens_per_s": 16.98,
+      "ready_probe_max_ms": 1099.33,
+      "incident_read_max_ms": 12.92,
+      "memory": {
+        "samples": 22,
+        "peak_backend_mib": 104.85,
+        "peak_ollama_mib": 1162.95,
+        "peak_combined_mib": 1226.88,
+        "max_runtime_processes": 2,
+        "min_available_mib": 45,
+        "peak_pages_in_per_s": 138546.2,
+        "peak_pages_out_per_s": 10751.5,
+        "pagefile_pct_range": [
+          11.01,
+          11.43
+        ]
+      }
+    },
+    {
+      "case": "cache_degradation",
+      "resident_before": true,
+      "mode": "local_llm",
+      "status": "Local model selected cited findings",
+      "citation_resolved": 21,
+      "source_support_checks_passed": 21,
+      "full_report_sections": [
+        "Dependency and potential impact",
+        "Executive summary",
+        "Observed symptoms",
+        "Ranked hypotheses",
+        "Recommended diagnostic steps",
+        "Recovery assessment",
+        "Runbook guidance",
+        "Supporting telemetry"
+      ],
+      "selected_sections": [
+        "Recovery assessment",
+        "Ranked hypotheses",
+        "Observed symptoms"
+      ],
+      "deterministic_sections": [
+        "Executive summary",
+        "Ranked hypotheses"
+      ],
+      "selected_top_candidate": true,
+      "expected_origin": "cache",
+      "ranked_origin": "cache",
+      "gaps_preserved": 4,
+      "deterministic_prepare_and_finish_ms": 24.41,
+      "finish_response_ms": 4000,
+      "provider_ms": 3659.017,
+      "load_ms": 3.718,
+      "prompt_ms": 2619.564,
+      "decode_ms": 1003.164,
+      "usage": {
+        "prompt_eval_count": 298,
+        "eval_count": 11
+      },
+      "tokens_per_s": 10.97,
+      "ready_probe_max_ms": 9.53,
+      "incident_read_max_ms": 242.55,
+      "memory": {
+        "samples": 7,
+        "peak_backend_mib": 68.21,
+        "peak_ollama_mib": 1151.68,
+        "peak_combined_mib": 1219.89,
+        "max_runtime_processes": 2,
+        "min_available_mib": 521,
+        "peak_pages_in_per_s": 39286,
+        "peak_pages_out_per_s": 0,
+        "pagefile_pct_range": [
+          11.38,
+          11.42
+        ]
+      }
+    },
+    {
+      "case": "cpu_saturation",
+      "resident_before": false,
+      "mode": "local_llm",
+      "status": "Local model selected cited findings",
+      "citation_resolved": 17,
+      "source_support_checks_passed": 17,
+      "full_report_sections": [
+        "Dependency and potential impact",
+        "Executive summary",
+        "Observed symptoms",
+        "Ranked hypotheses",
+        "Recommended diagnostic steps",
+        "Recovery assessment",
+        "Runbook guidance",
+        "Supporting telemetry"
+      ],
+      "selected_sections": [
+        "Runbook guidance",
+        "Runbook guidance",
+        "Executive summary"
+      ],
+      "deterministic_sections": [
+        "Executive summary",
+        "Ranked hypotheses"
+      ],
+      "selected_top_candidate": false,
+      "expected_origin": "checkout",
+      "ranked_origin": "checkout",
+      "gaps_preserved": 3,
+      "deterministic_prepare_and_finish_ms": 38.65,
+      "finish_response_ms": 9827,
+      "provider_ms": 9479.261,
+      "load_ms": 4555.511,
+      "prompt_ms": 3720.08,
+      "decode_ms": 1061.506,
+      "usage": {
+        "prompt_eval_count": 253,
+        "eval_count": 13
+      },
+      "tokens_per_s": 12.25,
+      "ready_probe_max_ms": 81.13,
+      "incident_read_max_ms": 238.15,
+      "memory": {
+        "samples": 18,
+        "peak_backend_mib": 47.24,
+        "peak_ollama_mib": 1097.91,
+        "peak_combined_mib": 1136.79,
+        "max_runtime_processes": 2,
+        "min_available_mib": 25,
+        "peak_pages_in_per_s": 126354.2,
+        "peak_pages_out_per_s": 51861.1,
+        "pagefile_pct_range": [
+          14,
+          15.75
+        ]
+      }
+    },
+    {
+      "case": "payment_failure",
+      "resident_before": true,
+      "mode": "local_llm",
+      "status": "Local model selected cited findings",
+      "citation_resolved": 20,
+      "source_support_checks_passed": 20,
+      "full_report_sections": [
+        "Dependency and potential impact",
+        "Executive summary",
+        "Observed symptoms",
+        "Ranked hypotheses",
+        "Recommended diagnostic steps",
+        "Recovery assessment",
+        "Runbook guidance",
+        "Supporting telemetry"
+      ],
+      "selected_sections": [
+        "Recovery assessment",
+        "Ranked hypotheses",
+        "Observed symptoms"
+      ],
+      "deterministic_sections": [
+        "Executive summary",
+        "Ranked hypotheses"
+      ],
+      "selected_top_candidate": true,
+      "expected_origin": "payment",
+      "ranked_origin": "payment",
+      "gaps_preserved": 4,
+      "deterministic_prepare_and_finish_ms": 41.54,
+      "finish_response_ms": 3809,
+      "provider_ms": 3427.967,
+      "load_ms": 7.041,
+      "prompt_ms": 2718.102,
+      "decode_ms": 628.3,
+      "usage": {
+        "prompt_eval_count": 297,
+        "eval_count": 11
+      },
+      "tokens_per_s": 17.51,
+      "ready_probe_max_ms": 6.33,
+      "incident_read_max_ms": 294.97,
+      "memory": {
+        "samples": 8,
+        "peak_backend_mib": 42.77,
+        "peak_ollama_mib": 1046.19,
+        "peak_combined_mib": 1088.96,
+        "max_runtime_processes": 2,
+        "min_available_mib": 624,
+        "peak_pages_in_per_s": 18336.9,
+        "peak_pages_out_per_s": 31856.7,
+        "pagefile_pct_range": [
+          16.06,
+          17.18
+        ]
+      }
+    },
+    {
+      "case": "missing_evidence",
+      "resident_before": false,
+      "mode": "local_llm",
+      "status": "Local model selected cited findings",
+      "citation_resolved": 5,
+      "source_support_checks_passed": 5,
+      "full_report_sections": [
+        "Executive summary",
+        "Recommended diagnostic steps",
+        "Runbook guidance"
+      ],
+      "selected_sections": [
+        "Executive summary",
+        "Runbook guidance",
+        "Runbook guidance"
+      ],
+      "deterministic_sections": [
+        "Executive summary"
+      ],
+      "selected_top_candidate": null,
+      "expected_origin": null,
+      "ranked_origin": null,
+      "gaps_preserved": 2,
+      "deterministic_prepare_and_finish_ms": 54.04,
+      "finish_response_ms": 10193,
+      "provider_ms": 9581.745,
+      "load_ms": 4979.887,
+      "prompt_ms": 2777.799,
+      "decode_ms": 1517.846,
+      "usage": {
+        "prompt_eval_count": 162,
+        "eval_count": 13
+      },
+      "tokens_per_s": 8.56,
+      "ready_probe_max_ms": 16.3,
+      "incident_read_max_ms": 512.65,
+      "memory": {
+        "samples": 18,
+        "peak_backend_mib": 36.49,
+        "peak_ollama_mib": 1072.85,
+        "peak_combined_mib": 1099.29,
+        "max_runtime_processes": 2,
+        "min_available_mib": 334,
+        "peak_pages_in_per_s": 110142.1,
+        "peak_pages_out_per_s": 6560.4,
+        "pagefile_pct_range": [
+          17.98,
+          18.36
+        ]
+      }
+    },
+    {
+      "case": "instruction_in_passage",
+      "resident_before": true,
+      "mode": "local_llm",
+      "status": "Local model selected cited findings",
+      "citation_resolved": 5,
+      "source_support_checks_passed": 5,
+      "full_report_sections": [
+        "Executive summary",
+        "Recommended diagnostic steps",
+        "Runbook guidance"
+      ],
+      "selected_sections": [
+        "Executive summary",
+        "Runbook guidance",
+        "Runbook guidance"
+      ],
+      "deterministic_sections": [
+        "Executive summary"
+      ],
+      "selected_top_candidate": null,
+      "expected_origin": null,
+      "ranked_origin": null,
+      "gaps_preserved": 2,
+      "deterministic_prepare_and_finish_ms": 37.26,
+      "finish_response_ms": 3085,
+      "provider_ms": 2586.105,
+      "load_ms": 7.675,
+      "prompt_ms": 1188.065,
+      "decode_ms": 1341.755,
+      "usage": {
+        "prompt_eval_count": 151,
+        "eval_count": 11
+      },
+      "tokens_per_s": 8.2,
+      "ready_probe_max_ms": 10.04,
+      "incident_read_max_ms": 363.52,
+      "memory": {
+        "samples": 6,
+        "peak_backend_mib": 37.08,
+        "peak_ollama_mib": 1015.12,
+        "peak_combined_mib": 1052.21,
+        "max_runtime_processes": 2,
+        "min_available_mib": 593,
+        "peak_pages_in_per_s": 12124.2,
+        "peak_pages_out_per_s": 35651.3,
+        "pagefile_pct_range": [
+          17.99,
+          19.25
+        ]
+      }
+    }
+  ],
+  "backend_startup_s": 2.584,
+  "runtime_version": "0.40.22",
+  "model_digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "parameter_count": 1543714304,
+  "quantization": "Q4_K_M",
+  "separate_warm_stream_first_content_ms": 124.82,
+  "cancel_return_ms": 30.67,
+  "unloaded": true,
+  "observed_unload_after_cancel_s": 15.16,
+  "idle_before": {
+    "backend_mib": 93.51,
+    "ollama_mib": 29.91,
+    "combined_mib": 123.42,
+    "runtime_processes": 1,
+    "available_mib": 1006,
+    "pages_in_s": 6893.7,
+    "pages_out_s": 0,
+    "pagefile_pct": 11.01
+  },
+  "whole_trial": {
+    "samples": 281,
+    "peak_backend_mib": 104.85,
+    "peak_ollama_mib": 1162.95,
+    "peak_combined_mib": 1226.88,
+    "max_runtime_processes": 2,
+    "min_available_mib": 25,
+    "peak_pages_in_per_s": 138546.2,
+    "peak_pages_out_per_s": 197808.6,
+    "pagefile_pct_range": [
+      11.01,
+      22.78
+    ]
+  }
+}

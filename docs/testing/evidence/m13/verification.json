@@ -1,0 +1,157 @@
+{
+  "dates": [
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "environment": "Windows, PowerShell, Python 3.12.4, Node 24.16.0, npm 12.0.2. Disposable simulator fixtures.",
+  "native_journeys": {
+    "edge": {
+      "admission": 2,
+      "experience": 1,
+      "focus": 3,
+      "foundation": 3,
+      "identity": 6,
+      "incident-recovery": 1,
+      "incidents": 1,
+      "investigation": 1,
+      "knowledge": 2,
+      "prediction": 2,
+      "progression": 1,
+      "remediation": 1,
+      "run-binding": 1,
+      "telemetry": 2
+    },
+    "brave": {
+      "admission": 2,
+      "experience": 1,
+      "focus": 3,
+      "foundation": 3,
+      "identity": 6,
+      "incident-recovery": 1,
+      "incidents": 1,
+      "investigation": 1,
+      "knowledge": 2,
+      "prediction": 2,
+      "progression": 1,
+      "remediation": 1,
+      "run-binding": 1,
+      "telemetry": 2
+    },
+    "note": "Fresh fixture per suite. Edge stopped mid-progression on 30 December. That suite was run from the beginning on resumption. The two local generation checks are separate."
+  },
+  "walkthrough": {
+    "type": "Supplemental Edge automation on the fresh native installation with seed 42. Guest actions scripted. Audit inspected read-only afterwards.",
+    "attempts": [
+      {
+        "note": "Back-to-back guests. First completed. Second timed out at queue selection after two peer rate refusals. Database also contains the earlier selector probe, so its rows are excluded.",
+        "http_429": 2,
+        "guests": [
+          {
+            "requests_including_admission": 89,
+            "incident_status": "resolved",
+            "incident_revisions": 9,
+            "linked_incident_receipts": 9,
+            "action_receipts": {
+              "remediation.approved": 1,
+              "remediation.awaiting_approval": 1,
+              "remediation.executing": 1,
+              "remediation.proposed": 1,
+              "remediation.succeeded": 1,
+              "remediation.verifying": 1
+            }
+          },
+          {
+            "requests_including_admission": 38,
+            "incident_status": "detected",
+            "incident_revisions": 1,
+            "linked_incident_receipts": 1,
+            "action_receipts": {}
+          }
+        ]
+      },
+      {
+        "note": "61 seconds between guests. Left on computed recovery. One proposal remained verifying. Missing final receipt failed the audit check.",
+        "http_429": 0,
+        "guests": [
+          {
+            "requests_including_admission": 89,
+            "incident_status": "resolved",
+            "incident_revisions": 9,
+            "linked_incident_receipts": 9,
+            "action_receipts": {
+              "remediation.approved": 1,
+              "remediation.awaiting_approval": 1,
+              "remediation.executing": 1,
+              "remediation.proposed": 1,
+              "remediation.succeeded": 1,
+              "remediation.verifying": 1
+            }
+          },
+          {
+            "requests_including_admission": 83,
+            "incident_status": "resolved",
+            "incident_revisions": 8,
+            "linked_incident_receipts": 8,
+            "action_receipts": {
+              "remediation.approved": 1,
+              "remediation.awaiting_approval": 1,
+              "remediation.executing": 1,
+              "remediation.proposed": 1,
+              "remediation.verifying": 1
+            }
+          }
+        ]
+      },
+      {
+        "note": "61 seconds between guests. Required Succeeded plus Recovery Verified. Reconciled incident revisions and all six lifecycle receipts for both guests.",
+        "http_429": 0,
+        "guests": [
+          {
+            "requests_including_admission": 89,
+            "incident_status": "resolved",
+            "incident_revisions": 9,
+            "linked_incident_receipts": 9,
+            "action_receipts": {
+              "remediation.approved": 1,
+              "remediation.awaiting_approval": 1,
+              "remediation.executing": 1,
+              "remediation.proposed": 1,
+              "remediation.succeeded": 1,
+              "remediation.verifying": 1
+            }
+          },
+          {
+            "requests_including_admission": 88,
+            "incident_status": "resolved",
+            "incident_revisions": 9,
+            "linked_incident_receipts": 9,
+            "action_receipts": {
+              "remediation.approved": 1,
+              "remediation.awaiting_approval": 1,
+              "remediation.executing": 1,
+              "remediation.proposed": 1,
+              "remediation.succeeded": 1,
+              "remediation.verifying": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "restart": {
+    "new_worker": true,
+    "restart_startup_s": 3.638,
+    "release_to_verification_with_restart_s": 15.59,
+    "same_key_replays": 2,
+    "states": {
+      "approved": 1,
+      "awaiting_approval": 1,
+      "executing": 1,
+      "proposed": 1,
+      "succeeded": 1,
+      "verifying": 1
+    },
+    "final_version": 5,
+    "incident": "detected"
+  }
+}
